@@ -1,0 +1,210 @@
+%-------------------------
+% Resume in Latex
+% Author
+% License : MIT
+%------------------------
+
+%---- Required Packages and Functions ----
+
+\documentclass[a4paper,11pt]{article}
+\usepackage{latexsym}
+\usepackage{xcolor}
+\usepackage{float}
+\usepackage{ragged2e}
+\usepackage[empty]{fullpage}
+\usepackage{wrapfig}
+\usepackage{lipsum}
+\usepackage{tabularx}
+\usepackage{titlesec}
+\usepackage{geometry}
+\usepackage{marvosym}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage{fontawesome5}
+\usepackage{multicol}
+\usepackage{graphicx}
+\usepackage{cfr-lm}
+\usepackage[T1]{fontenc}
+\setlength{\multicolsep}{0pt} 
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\geometry{left=1.4cm, top=0.8cm, right=1.2cm, bottom=1cm}
+% Adjust margins
+%\addtolength{\oddsidemargin}{-0.5in}
+%\addtolength{\evensidemargin}{-0.5in}
+%\addtolength{\textwidth}{1in}
+\usepackage[most]{tcolorbox}
+\tcbset{
+    frame code={}
+    center title,
+    left=0pt,
+    right=0pt,
+    top=0pt,
+    bottom=0pt,
+    colback=gray!20,
+    colframe=white,
+    width=\dimexpr\textwidth\relax,
+    enlarge left by=-2mm,
+    boxsep=4pt,
+    arc=0pt,outer arc=0pt,
+}
+
+\urlstyle{same}
+
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-7pt}]
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[2]{
+  \item{
+    \textbf{#1}{\hspace{0.5mm}#2 \vspace{-0.5mm}}
+  }
+}
+
+\newcommand{\resumePOR}[3]{
+\vspace{0.5mm}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1}\hspace{0.3mm}#2 & \textit{\small{#3}} 
+    \end{tabular*}
+    \vspace{-2mm}
+}
+
+\newcommand{\resumeSubheading}[4]{
+\vspace{0.5mm}\item
+    \begin{tabular*}{0.98\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textit{\footnotesize{#4}} \\
+      \textit{\footnotesize{#3}} &  \footnotesize{#2}\\
+    \end{tabular*}
+    \vspace{-2.4mm}
+}
+
+\newcommand{\resumeProject}[4]{
+\vspace{0.5mm}\item
+    \begin{tabular*}{0.98\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textit{\footnotesize{#3}} \\
+      \footnotesize{\textit{#2}} & \footnotesize{#4}
+    \end{tabular*}
+    \vspace{-2.4mm}
+}
+
+\newcommand{\resumeSubItem}[2]{\resumeItem{#1}{#2}\vspace{-4pt}}
+
+% \renewcommand{\labelitemii}{$\circ$}
+\renewcommand{\labelitemi}{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=*,labelsep=0mm]}
+\newcommand{\resumeHeadingSkillStart}{\begin{itemize}[leftmargin=*,itemsep=1.7mm, rightmargin=2ex]}
+\newcommand{\resumeItemListStart}{\begin{justify}\begin{itemize}[leftmargin=3ex, rightmargin=2ex, noitemsep,labelsep=1.2mm,itemsep=0mm]\small}
+
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}\vspace{2mm}}
+\newcommand{\resumeHeadingSkillEnd}{\end{itemize}\vspace{-2mm}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\end{justify}\vspace{-2mm}}
+\newcommand{\cvsection}[1]{%
+\vspace{2mm}
+\begin{tcolorbox}
+    \textbf{\large #1}
+\end{tcolorbox}
+    \vspace{-4mm}
+}
+
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}%
+\newcolumntype{R}{>{\raggedleft\arraybackslash}X}%
+\newcolumntype{C}{>{\centering\arraybackslash}X}%
+%---- End of Packages and Functions ------
+
+%-------------------------------------------
+%%%%%%  CV STARTS HERE  %%%%%%%%%%%
+%%%%%% DEFINE ELEMENTS HERE %%%%%%%
+
+\begin{document}
+\fontfamily{cmr}\selectfont
+%----------HEADING-----------------
+
+\begin{tabularx}{\linewidth}{L r}
+  \textbf{\Large Rahul Valavoju} & \raisebox{0.0\height}{\footnotesize \faPhone}\ +91-9391376603 \\
+  B.Tech in Computer Science & \href{mailto:rahulvalavoju123@gmail.com}{\raisebox{0.0\height}{\footnotesize \faEnvelope}\ rahulvalavoju123@gmail.com} \\
+  Keshav Memorial Institute Of Technology & \href{https://github.com/rahul}{\raisebox{0.0\height}{\footnotesize \faGithub}\ github.com/rahul} \\
+  Hyderabad, India & \href{https://linkedin.com/rahul}{\raisebox{0.0\height}{\footnotesize \faLinkedin}\ linkedin.com/rahul} \\
+\end{tabularx}
+
+
+%-----------EDUCATION-----------
+\section{\textbf{Education}}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Keshav Memorial Institute Of Technology}{CGPA: 8.1}
+      {B.Tech in Computer Science}{2026}
+  \resumeSubHeadingListEnd
+\vspace{-5.5mm}
+
+
+%-----------EXPERIENCE-----------------
+\section{\textbf{Experience}}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Feuji}{Hyderabad, India}
+      {AI Intern}{May 2025 – July 2025}
+      \vspace{-2.0mm}
+      \resumeItemListStart
+        \item {Contributed to the development of a real-time supply chain application, leveraging Spring Boot for backend services and PostgreSQL for data management.}
+    \resumeItemListEnd
+  \resumeSubHeadingListEnd
+\vspace{-8.5mm}
+
+
+%-----------PROJECTS-----------------
+\section{\textbf{Personal Projects}}
+\resumeSubHeadingListStart
+    \resumeProject
+      {Diabetes Risk Prediction System} %Project Name
+      {Developed a cross-platform application for predicting diabetes risk.} %Project description(Your input in the project)
+      {Individual Project} %Event dates
+      {} %Location, Context
+
+      \resumeItemListStart
+        \item {Tools \& technologies used: Python, MERN Stack (MongoDB, Express.js, React.js, Node.js), Next.js}
+        \item {Achieved 77\% prediction accuracy in identifying diabetes risk. \href{https://github.com/RAHULGIT99/Diabetic-App}{\faGithub~GitHub Repository}}
+    \resumeItemListEnd
+    \vspace{-2mm}
+\resumeSubHeadingListEnd
+\vspace{-5.5mm}
+
+
+%-----------Technical skills-----------------
+\section{\textbf{Technical Skills and Interests}}
+  \begin{itemize}[leftmargin=0.05in, label={}]
+    \small{\item{
+      \textbf{Languages}{: Python, Java, SQL} \\
+      \textbf{Frameworks \& Libraries}{: Spring Boot, MERN Stack (MongoDB, Express.js, React.js, Node.js), Next.js, Bootstrap, CSS} \\
+      \textbf{Databases}{: PostgreSQL} \\
+      \textbf{Developer Tools}{: VS Code, Postman} \\
+      \textbf{Soft Skills}{: } \\
+      \textbf{Coursework}{: } \\
+      \textbf{Areas of Interest}{: } \\
+    }}
+  \end{itemize}
+  \vspace{-16pt}
+
+
+%-----------Achievements-----------------
+\section{\textbf{Achievements}}
+\vspace{-0.4mm}
+\resumeSubHeadingListStart
+\resumePOR{Hackathon Winner}{ (Secured 1st place at College Hackathon)}{2025}
+\resumeSubHeadingListEnd
+\vspace{-5mm}
+
+
+%-------------------------------------------
+\end{document}

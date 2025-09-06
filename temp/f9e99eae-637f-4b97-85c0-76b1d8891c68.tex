@@ -1,0 +1,280 @@
+%-------------------------
+% Resume in Latex
+% Author
+% License : MIT
+%------------------------
+
+%---- Required Packages and Functions ----
+
+\documentclass[a4paper,11pt]{article}
+\usepackage{latexsym}
+\usepackage{xcolor}
+\usepackage{float}
+\usepackage{ragged2e}
+\usepackage[empty]{fullpage}
+\usepackage{wrapfig}
+\usepackage{lipsum}
+\usepackage{tabularx}
+\usepackage{titlesec}
+\usepackage{geometry}
+\usepackage{marvosym}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage{fontawesome5}
+\usepackage{multicol}
+\usepackage{graphicx}
+\usepackage{cfr-lm}
+\usepackage[T1]{fontenc}
+\setlength{\multicolsep}{0pt} 
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\geometry{left=1.4cm, top=0.8cm, right=1.2cm, bottom=1cm}
+% Adjust margins
+%\addtolength{\oddsidemargin}{-0.5in}
+%\addtolength{\evensidemargin}{-0.5in}
+%\addtolength{\textwidth}{1in}
+\usepackage[most]{tcolorbox}
+\tcbset{
+    frame code={}
+    center title,
+    left=0pt,
+    right=0pt,
+    top=0pt,
+    bottom=0pt,
+    colback=gray!20,
+    colframe=white,
+    width=\dimexpr\textwidth\relax,
+    enlarge left by=-2mm,
+    boxsep=4pt,
+    arc=0pt,outer arc=0pt,
+}
+
+\urlstyle{same}
+
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-7pt}]
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[2]{
+  \item{
+    \textbf{#1}{\hspace{0.5mm}#2 \vspace{-0.5mm}}
+  }
+}
+
+\newcommand{\resumePOR}[3]{
+\vspace{0.5mm}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1}\hspace{0.3mm}#2 & \textit{\small{#3}} 
+    \end{tabular*}
+    \vspace{-2mm}
+}
+
+\newcommand{\resumeSubheading}[4]{
+\vspace{0.5mm}\item
+    \begin{tabular*}{0.98\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textit{\footnotesize{#4}} \\
+      \textit{\footnotesize{#3}} &  \footnotesize{#2}\\
+    \end{tabular*}
+    \vspace{-2.4mm}
+}
+
+\newcommand{\resumeProject}[4]{
+\vspace{0.5mm}\item
+    \begin{tabular*}{0.98\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textit{\footnotesize{#3}} \\
+      \footnotesize{\textit{#2}} & \footnotesize{#4}
+    \end{tabular*}
+    \vspace{-2.4mm}
+}
+
+\newcommand{\resumeSubItem}[2]{\resumeItem{#1}{#2}\vspace{-4pt}}
+
+% \renewcommand{\labelitemii}{$\circ$}
+\renewcommand{\labelitemi}{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=*,labelsep=0mm]}
+\newcommand{\resumeHeadingSkillStart}{\begin{itemize}[leftmargin=*,itemsep=1.7mm, rightmargin=2ex]}
+\newcommand{\resumeItemListStart}{\begin{justify}\begin{itemize}[leftmargin=3ex, rightmargin=2ex, noitemsep,labelsep=1.2mm,itemsep=0mm]\small}
+
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}\vspace{2mm}}
+\newcommand{\resumeHeadingSkillEnd}{\end{itemize}\vspace{-2mm}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\end{justify}\vspace{-2mm}}
+\newcommand{\cvsection}[1]{%
+\vspace{2mm}
+\begin{tcolorbox}
+    \textbf{\large #1}
+\end{tcolorbox}
+    \vspace{-4mm}
+}
+
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}%
+\newcolumntype{R}{>{\raggedleft\arraybackslash}X}%
+\newcolumntype{C}{>{\centering\arraybackslash}X}%
+%---- End of Packages and Functions ------
+
+%-------------------------------------------
+%%%%%%  CV STARTS HERE  %%%%%%%%%%%
+%%%%%% DEFINE ELEMENTS HERE %%%%%%%
+\newcommand{\name}{Rahul Valavoju} % Your Name
+\newcommand{\phone}{9391376603} % Your Phone Number
+\newcommand{\emaila}{rahulvalavoju123@gmail.com} %Email 1
+
+
+
+
+\begin{document}
+\fontfamily{cmr}\selectfont
+%----------HEADING-----------------
+\begin{tabularx}{\linewidth}{L R}
+  \textbf{\Large \name} & {\raisebox{0.0\height}{\footnotesize \faPhone}\ +91-\phone} \\
+  \href{mailto:\emaila}{\raisebox{0.0\height}{\footnotesize \faEnvelope}\ {\emaila}} & \href{https://github.com/RAHULGIT99}{\raisebox{0.0\height}{\footnotesize \faGithub}\ {RAHULGIT99}} \\
+  & \href{https://www.linkedin.com/in/rahul-valavoju/}{\raisebox{0.0\height}{\footnotesize \faLinkedin}\ {Rahul Valavoju}}
+\end{tabularx}
+
+%-----------PROFESSIONAL SUMMARY-----------------
+\cvsection{\textbf{Professional Summary}}
+\begin{itemize}[leftmargin=3ex, rightmargin=2ex, noitemsep,labelsep=1.2mm,itemsep=0mm]\small
+    \item Highly motivated AI/ML enthusiast and Full Stack Developer with expertise in \textbf{Java, Python, Spring Boot, React.js, and NLP}. Proven ability to design, develop, and deploy scalable applications and AI models that drive efficiency and enhance user experience. Seeking to leverage strong technical skills and problem-solving abilities in a challenging role.
+\end{itemize}
+\vspace{-5.5mm}
+
+%-----------EDUCATION-----------
+\cvsection{\textbf{Education}}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Keshav Memorial Institute Of Technology}{CGPA: 8.1}
+      {B.Tech in Computer Science}{2022 -- 2026}
+    \resumeSubheading
+      {Narayana Junior College}{Percentage: 94.8\%}
+      {M.P.C}{2020 -- 2022}
+    \resumeSubheading
+      {Narayana Olympiad High School}{CGPA: 10}
+      {SSC}{Up to 2020}
+  \resumeSubHeadingListEnd
+\vspace{-5.5mm}
+%
+
+%-----------Technical skills-----------------
+\cvsection{\textbf{Technical Skills}}
+  \begin{itemize}[leftmargin=0.05in, label={}]
+    \small{\item{
+      \textbf{Programming Languages}{: Java, Python, Javascript, SQL, HTML, CSS} \\
+      \textbf{Frameworks}{: Spring Boot, React.js, Node.js, Express.js, FastAPI} \\
+      \textbf{Databases \& Cloud}{: PostgreSQL, MongoDB, AWS (Basic)} \\
+      \textbf{Developer Tools}{: Git, VS Code, Postman, Docker} \\
+      \textbf{AI/ML Technologies}{: Machine Learning, Natural Language Processing (NLP), Deep Learning, Prompt Engineering} \\
+    }}
+  \end{itemize}
+  \vspace{-16pt}
+
+
+%-----------EXPERIENCE-----------------
+\cvsection{\textbf{Experience}}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {AI Intern -- Feuji}{Hyderabad, India}
+      {AI/Backend Developer Intern}{May 2025 – July 2025}
+      \vspace{-2.0mm}
+      \resumeItemListStart
+    \item Architected and developed robust \textbf{backend services} for a real-world Gate Management System, leveraging \textbf{Spring Boot} for high performance and scalability.
+    \item Engineered and optimized \textbf{PostgreSQL} databases, ensuring efficient data storage and rapid retrieval for critical supply chain operations.
+    \item Collaborated cross-functionally to design and implement \textbf{scalable, production-ready RESTful APIs}, significantly enhancing overall system performance and responsiveness.
+    \resumeItemListEnd
+  \resumeSubHeadingListEnd
+\vspace{-8.5mm}
+
+
+%-----------PROJECTS-----------------
+\cvsection{\textbf{Personal Projects}}
+\resumeSubHeadingListStart
+
+    \resumeProject
+      {AI Powered Interview Assistant} %Project Name
+      {\href{https://github.com/RAHULGIT99/samvaad}{GitHub}} % Project Link
+      {AI, NLP, Speech-to-Text, Text-to-Speech} % Technologies
+      {} % Empty for date, as it's in the description
+
+      \resumeItemListStart
+        \item Architected and deployed an \textbf{AI-driven interview assistant} that simulates interviews, comprehensively evaluates candidate responses, and delivers real-time, actionable feedback.
+        \item Integrated advanced \textbf{Speech-to-Text (STT), Text-to-Speech (TTS), and Natural Language Processing (NLP)} modules to accurately assess verbal answers and communication proficiency.
+        \item Developed a sophisticated scoring algorithm to objectively rate responses based on relevance, clarity, and confidence, facilitating user skill progression and interview performance tracking.
+    \resumeItemListEnd
+    \vspace{-2mm}
+    
+    \resumeProject
+      {E-commerce Review Analysis Platform} %Project Name
+      {\href{https://github.com/RAHULGIT99/MERN-PROJECT}{GitHub}} % Project Link
+      {MERN Stack, NLP, Text Summarization} % Technologies
+      {} % Empty for date
+
+      \resumeItemListStart
+        \item Developed a robust e-commerce aggregator platform that performs \textbf{Natural Language Processing (NLP)} to generate concise summaries from multi-platform customer reviews.
+        \item Significantly reduced manual review analysis time by \textbf{over 70\%}, enhancing user decision-making and product evaluation.
+    \resumeItemListEnd
+    \vspace{-2mm}
+
+    \resumeProject
+      {Diabetes Risk Prediction System} %Project Name
+      {\href{https://github.com/RAHULGIT99/Diabetic-App}{GitHub}} % Project Link
+      {Machine Learning, Cross-Platform Mobile Dev, Python} % Technologies
+      {} % Empty for date
+
+      \resumeItemListStart
+        \item Engineered a cross-platform mobile application utilizing \textbf{Machine Learning} algorithms to predict diabetes risk with high accuracy, enabling early risk assessment.
+        \item Implemented comprehensive data preprocessing and model training pipelines to ensure reliable predictions.
+    \resumeItemListEnd
+    \vspace{-2mm}
+      
+  \resumeSubHeadingListEnd
+\vspace{-5.5mm}
+
+
+%-----------Achievements-----------------
+\cvsection{\textbf{Achievements & Contributions}}
+\vspace{-0.4mm}
+\resumeSubHeadingListStart
+\resumePOR{Awarded 1st place for an innovative Email Summarization Tool}
+    {Datamatics Competition}
+    {Year (Implied)}
+    \resumeItemListStart
+        \item Successfully reduced customer response times by an estimated \textbf{30\%} and significantly boosted customer support efficiency.
+    \resumeItemListEnd
+    
+\resumePOR{Achieved 1st place recognition for a Smart Interview Assistant}
+    {Recruitment Innovation Challenge}
+    {Year (Implied)}
+    \resumeItemListStart
+        \item Automated and streamlined the recruitment process, substantially improving candidate screening efficiency.
+    \resumeItemListEnd
+
+\resumePOR{Ranked among the Top 15 out of 350+ participants}
+    {E-commerce Aggregator Development}
+    {Year (Implied)}
+    \resumeItemListStart
+        \item Developed a platform that enhanced user online shopping experience and decision-making.
+    \resumeItemListEnd
+
+\resumePOR{Secured 4th place at the Feuji AI Hackathon}
+    {UI Automation Tool Development}
+    {Year (Implied)}
+    \resumeItemListStart
+        \item Innovated a \textbf{UI automation tool} capable of automated testing and generating intuitive website navigation mindmaps, demonstrating expertise in test automation and AI.
+    \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+\vspace{-5mm}
+
+
+%-------------------------------------------
+\end{document}

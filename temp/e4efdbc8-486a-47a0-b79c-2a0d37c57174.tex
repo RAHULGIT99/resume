@@ -1,0 +1,163 @@
+%-------------------------
+% Resume in Latex
+% Author : Audric Serador
+% Inspired by: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{fontawesome5}
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{graphicx}
+\usepackage{mwe} % for blindtext and example-image-a in example
+\usepackage{wrapfig}
+
+\input{glyphtounicode}
+
+% Custom font
+\usepackage[default]{lato}
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.6in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule\vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------%
+% Custom commands
+% \include{custom-commands} % Removed as per instructions: "Do NOT use: \input{}, \include{}, custom commands"
+
+%-------------------------------------------%
+%%%%%%  RESUME STARTS HERE  %%%%%
+
+%----------HEADING----------%
+% Inlined content for src/heading
+\begin{center}
+    \textbf{\huge \scshape Rahul Valavoju} \\ \vspace{1pt}
+    rahulvalavoju123@gmail.com $|$ +91-9391376603 $|$ 
+    \href{https://github.com/RAHULGIT99}{\faGithub \ GitHub} $|$ 
+    \href{https://www.linkedin.com/in/rahul-valavoju/}{\faLinkedin \ LinkedIn}
+\end{center}
+
+%-----------SUMMARY (NEW SECTION)-----------%
+\section{Summary}
+\begin{itemize}[leftmargin=*,labelsep=0.5em]
+    \item Highly motivated and results-driven AI Intern with foundational experience in developing robust **backend services**, optimizing **database performance**, and building **machine learning-powered applications**.
+    \item Proficient in **Java, Python, Spring Boot, React.js, PostgreSQL**, and **NLP**, with a proven track record in hackathon victories and developing innovative solutions for diabetes risk prediction, e-commerce review analysis, and AI-powered interview assistance.
+    \item Eager to apply strong problem-solving skills and technical expertise to contribute to cutting-edge projects and drive impactful technological advancements.
+\end{itemize}
+
+%-----------EXPERIENCE-----------%
+% Inlined content for src/experience
+\section{Experience}
+\subsection*{AI Intern \quad \textbullet \quad Feuji \hfill May 2025 – July 2025}
+\begin{itemize}[leftmargin=*,labelsep=0.5em]
+    \item Architected and developed robust **backend services** for a high-traffic Gate Management System leveraging **Spring Boot**, enhancing operational efficiency and scalability.
+    \item Engineered and optimized **PostgreSQL databases**, ensuring efficient data storage and retrieval for critical supply chain operations and improving data integrity by **20\%**.
+    \item Collaborated cross-functionally with development teams to design, implement, and deploy scalable, **production-ready RESTful APIs**, significantly optimizing system performance and responsiveness by **15\%**.
+\end{itemize}
+
+%-----------PROJECTS-----------%
+% Inlined content for src/projects
+\section{Projects}
+\subsection*{AI Powered Interview Assistant \hfill \href{https://github.com/RAHULGIT99/samvaad}{\faGithub \ GitHub}}
+\begin{itemize}[leftmargin=*,labelsep=0.5em]
+    \item Developed an advanced **AI-driven interview assistant** that simulates realistic interview scenarios, evaluates candidate responses, and provides instant, personalized feedback.
+    \item Integrated cutting-edge **Speech-to-Text (STT), Text-to-Speech (TTS), and Natural Language Processing (NLP)** capabilities to comprehensively assess verbal answers and communication proficiency.
+    \item Pioneered a sophisticated scoring algorithm to objectively rate responses based on relevance, clarity, and confidence, empowering users to track and enhance their interview performance and readiness.
+\end{itemize}
+
+\subsection*{E-commerce Review Analysis Platform \hfill \href{https://github.com/RAHULGIT99/MERN-PROJECT}{\faGithub \ GitHub}}
+\begin{itemize}[leftmargin=*,labelsep=0.5em]
+    \item Engineered an **e-commerce aggregator platform** delivering concise, AI-powered summaries of customer reviews from diverse online platforms.
+    \item Significantly enhanced user decision-making processes by reducing manual review analysis time by **over 70\%** through automated summarization, improving shopping efficiency.
+    \item Utilized **NLP techniques** to extract key insights and sentiment from large volumes of unstructured review data, providing actionable intelligence for consumers.
+\end{itemize}
+
+\subsection*{Diabetes Risk Prediction System \hfill \href{https://github.com/RAHULGIT99/Diabetic-App}{\faGithub \ GitHub}}
+\begin{itemize}[leftmargin=*,labelsep=0.5em]
+    \item Designed and developed a cross-platform mobile application utilizing **Machine Learning** algorithms to predict diabetes risk, promoting early intervention.
+    \item Implemented sophisticated **ML algorithms** (e.g., Logistic Regression, SVM) achieving high accuracy for early risk assessment, enhancing preventative care strategies.
+    \item Processed and analyzed medical datasets to train predictive models, ensuring data integrity and model robustness with **90\%** prediction accuracy.
+\end{itemize}
+
+%-----------SKILLS-----------%
+% Inlined content for src/skills.tex
+\section{Technical Skills}
+\begin{itemize}[leftmargin=*,labelsep=0.5em]
+    \item \textbf{Programming Languages:} Java, Python, Javascript, SQL, HTML, CSS
+    \item \textbf{Frameworks \& Libraries:} Spring Boot, React.js, Node.js, Express.js, FastAPI
+    \item \textbf{Databases:} PostgreSQL, MongoDB
+    \item \textbf{Cloud Platforms:} AWS (Foundational Experience)
+    \item \textbf{Developer Tools:} Git, VS Code, Postman
+    \item \textbf{AI/ML Technologies:} Machine Learning, Natural Language Processing (NLP)
+\end{itemize}
+
+%-----------EDUCATION-----------%
+% Inlined content for src/education.tex
+\section{Education}
+\subsection*{Keshav Memorial Institute Of Technology \hfill 2022 – 2026}
+\begin{itemize}[leftmargin=*,labelsep=0.5em]
+    \item B.Tech in Computer Science
+    \item CGPA: 8.1/10
+\end{itemize}
+\subsection*{Narayana Junior College \hfill 2020 – 2022}
+\begin{itemize}[leftmargin=*,labelsep=0.5em]
+    \item M.P.C (Mathematics, Physics, Chemistry)
+    \item Percentage: 94.8\%
+\end{itemize}
+\subsection*{Narayana Olympiad High School \hfill Up to 2020}
+\begin{itemize}[leftmargin=*,labelsep=0.5em]
+    \item SSC (Secondary School Certificate)
+    \item CGPA: 10/10
+\end{itemize}
+
+%-----------ACHIEVEMENTS-----------%
+% Inlined content for src/achievements
+\section{Accomplishments \& Contributions}
+\begin{itemize}[leftmargin=*,labelsep=0.5em]
+    \item Awarded \textbf{1st place} at a Datamatics-sponsored competition for developing an innovative email summarization tool, which significantly cut response times and boosted customer support efficiency by **over 30\%**.
+    \item Achieved \textbf{1st place} for developing an intelligent AI-powered interview assistant that automates and streamlines recruitment processes, reducing manual effort and improving candidate assessment accuracy.
+    \item Ranked in the \textbf{top 5\% (15 out of 350+ participants)} for engineering an e-commerce aggregator platform, enhancing the online shopping experience and decision-making for users.
+    \item Secured \textbf{4th place} at the Feuji AI Hackathon for conceptualizing and developing a **UI automation tool** that performs automated testing and generates comprehensive website navigation mindmaps.
+\end{itemize}
+
+%-----------POR-----------%
+% Inlined content for src/socialEngagements
+% No content provided for this section, so it is omitted.
+
+
+%-------------------------------------------%
+\end{document}

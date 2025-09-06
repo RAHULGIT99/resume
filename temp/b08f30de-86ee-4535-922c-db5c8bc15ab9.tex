@@ -1,0 +1,231 @@
+%-------------------------
+% Resume in Latex
+% Author
+% License : MIT
+%------------------------
+
+%---- Required Packages and Functions ----
+
+\documentclass[a4paper,11pt]{article}
+\usepackage{latexsym}
+\usepackage{xcolor}
+\usepackage{float}
+\usepackage{ragged2e}
+\usepackage[empty]{fullpage}
+\usepackage{wrapfig}
+\usepackage{lipsum}
+\usepackage{tabularx}
+\usepackage{titlesec}
+\usepackage{geometry}
+\usepackage{marvosym}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage{fontawesome5}
+\usepackage{multicol}
+\usepackage{graphicx}
+\usepackage{cfr-lm}
+\usepackage[T1]{fontenc}
+\setlength{\multicolsep}{0pt} 
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\geometry{left=1.4cm, top=0.8cm, right=1.2cm, bottom=1cm}
+% Adjust margins
+%\addtolength{\oddsidemargin}{-0.5in}
+%\addtolength{\evensidemargin}{-0.5in}
+%\addtolength{\textwidth}{1in}
+\usepackage[most]{tcolorbox}
+\tcbset{
+    frame code={}
+    center title,
+    left=0pt,
+    right=0pt,
+    top=0pt,
+    bottom=0pt,
+    colback=gray!20,
+    colframe=white,
+    width=\dimexpr\textwidth\relax,
+    enlarge left by=-2mm,
+    boxsep=4pt,
+    arc=0pt,outer arc=0pt,
+}
+
+\urlstyle{same}
+
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-7pt}]
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[2]{
+  \item{
+    \textbf{#1}{\hspace{0.5mm}#2 \vspace{-0.5mm}}
+  }
+}
+
+\newcommand{\resumePOR}[3]{
+\vspace{0.5mm}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1}\hspace{0.3mm}#2 & \textit{\small{#3}} 
+    \end{tabular*}
+    \vspace{-2mm}
+}
+
+\newcommand{\resumeSubheading}[4]{
+\vspace{0.5mm}\item
+    \begin{tabular*}{0.98\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textit{\footnotesize{#4}} \\
+      \textit{\footnotesize{#3}} &  \footnotesize{#2}\\
+    \end{tabular*}
+    \vspace{-2.4mm}
+}
+
+\newcommand{\resumeProject}[4]{
+\vspace{0.5mm}\item
+    \begin{tabular*}{0.98\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textit{\footnotesize{#3}} \\
+      \footnotesize{\textit{#2}} & \footnotesize{#4}
+    \end{tabular*}
+    \vspace{-2.4mm}
+}
+
+\newcommand{\resumeSubItem}[2]{\resumeItem{#1}{#2}\vspace{-4pt}}
+
+% \renewcommand{\labelitemii}{$\circ$}
+\renewcommand{\labelitemi}{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=*,labelsep=0mm]}
+\newcommand{\resumeHeadingSkillStart}{\begin{itemize}[leftmargin=*,itemsep=1.7mm, rightmargin=2ex]}
+\newcommand{\resumeItemListStart}{\begin{justify}\begin{itemize}[leftmargin=3ex, rightmargin=2ex, noitemsep,labelsep=1.2mm,itemsep=0mm]\small}
+
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}\vspace{2mm}}
+\newcommand{\resumeHeadingSkillEnd}{\end{itemize}\vspace{-2mm}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\end{justify}\vspace{-2mm}}
+\newcommand{\cvsection}[1]{%
+\vspace{2mm}
+\begin{tcolorbox}
+    \textbf{\large #1}
+\end{tcolorbox}
+    \vspace{-4mm}
+}
+
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}%
+\newcolumntype{R}{>{\raggedleft\arraybackslash}X}%
+\newcolumntype{C}{>{\centering\arraybackslash}X}%
+%---- End of Packages and Functions ------
+
+%-------------------------------------------
+%%%%%%  CV STARTS HERE  %%%%%%%%%%%
+%%%%%% DEFINE ELEMENTS HERE %%%%%%%
+\renewcommand{\name}{Rahul Valavoju}
+\renewcommand{\course}{B.Tech in Computer Science} % Used as a placeholder for degree type
+\renewcommand{\roll}{} % No roll number provided
+\renewcommand{\phone}{9391376603} % Extracted phone number
+\renewcommand{\emaila}{rahulvalavoju123@gmail.com}
+\renewcommand{\emailb}{} % No second email provided
+\newcommand{\githubProfileURL}{https://github.com/rahul}
+\newcommand{\linkedinProfileURL}{https://linkedin.com/rahul}
+
+
+\begin{document}
+\fontfamily{cmr}\selectfont
+%----------HEADING-----------------
+% Removed the \parbox with \includegraphics as logo.jpg is not provided and would cause a compilation error.
+\parbox{\dimexpr\linewidth\relax}{ % Adjusted width to full linewidth since no image box
+\begin{tabularx}{\linewidth}{L r} \\
+  \textbf{\Large \name} & {\raisebox{0.0\height}{\footnotesize \faPhone}\ +91-\phone}\\
+  {} & \href{mailto:\emaila}{\raisebox{0.0\height}{\footnotesize \faEnvelope}\ {\emaila}} \\
+  {} &  \href{\githubProfileURL}{\raisebox{0.0\height}{\footnotesize \faGithub}\ {github.com/rahul}} \\
+  {} & \href{\linkedinProfileURL}{\raisebox{0.0\height}{\footnotesize \faLinkedin}\ {linkedin.com/rahul}}
+\end{tabularx}
+}
+
+
+%-----------EDUCATION-----------
+\section{\textbf{Education}}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {KMIT, Hyderabad}{CGPA: 8.3}
+      {Bachelor of Technology in Computer Science}{Expected Graduation: 2026}
+  \resumeSubHeadingListEnd
+\vspace{-5.5mm}
+%
+
+%-----------Technical skills-----------------
+\section{\textbf{Technical Skills and Interests}}
+  \begin{itemize}[leftmargin=0.05in, label={}]
+    \small{\item{
+      \textbf{Languages}{: Java, Python} \\
+      \textbf{Frameworks}{: MERN Stack (MongoDB, Express.js, React, Node.js), Spring Boot} \\
+      \textbf{Developer Tools}{: Git} \\ % Common dev tool assumed
+      \textbf{Cloud/Databases}{: MongoDB} \\
+      % Remaining categories are left blank as no user data was provided for them.
+      \textbf{Soft Skills}{: } \\
+      \textbf{Coursework}{: } \\
+      \textbf{Areas of Interest}{: } \\
+    }}
+  \end{itemize}
+  \vspace{-16pt}
+
+
+
+%-----------EXPERIENCE-----------------
+% No experience data provided by the user. Section heading kept as per template.
+\section{\textbf{Experience}}
+  \resumeSubHeadingListStart
+  \resumeSubHeadingListEnd
+\vspace{-8.5mm}
+
+
+
+%-----------PROJECTS-----------------
+\section{\textbf{Personal Projects}}
+\resumeSubHeadingListStart
+
+    \resumeProject
+      {Mobile Diabetic App} % Project Name
+      {Cross-platform mobile application development} % Project description (Your input in the project)
+      {Ongoing} % Event dates - No specific date provided, using Ongoing
+
+      \resumeItemListStart
+        \item {Tools \& technologies used: MERN Stack (MongoDB, Express.js, React, Node.js)}
+        \item {Developed a cross-platform mobile application for diabetes management, achieving 77\% accuracy in a critical classification feature.}
+        \item {GitHub: \href{https://github.com/hi}{github.com/hi}}
+    \resumeItemListEnd
+    \vspace{-2mm}
+      
+  \resumeSubHeadingListEnd
+\vspace{-5.5mm}
+
+
+%-----------Positions of Responsibility-----------------
+% No positions of responsibility data provided by the user. Section heading kept as per template.
+\section{\textbf{Positions of Responsibility}}
+\vspace{-0.4mm}
+\resumeSubHeadingListStart
+\resumeSubHeadingListEnd
+\vspace{-5mm}
+
+
+%-----------Achievements-----------------
+\section{\textbf{Achievements}}
+\vspace{-0.4mm}
+\resumeSubHeadingListStart
+\resumePOR{First Place at University Hackathon} % Award
+    {Developed an innovative UI automation solution.} % Description
+    {} % Event dates - No specific date provided
+\resumeSubHeadingListEnd
+\vspace{-5mm}
+
+
+%-------------------------------------------
+\end{document}

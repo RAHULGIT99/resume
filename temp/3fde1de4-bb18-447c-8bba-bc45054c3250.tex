@@ -1,0 +1,141 @@
+%-------------------------
+% Resume in Latex
+% Author : Audric Serador
+% Inspired by: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{fontawesome5}
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+% Custom font
+\usepackage[default]{lato}
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+\vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule\vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------%
+% No custom commands or external includes as per instructions.
+
+\begin{document}
+
+%-------------------------------------------%
+%%%%%%  RESUME STARTS HERE  %%%%%
+
+%----------HEADING----------%
+\begin{center}
+    {\Large \scshape Rahul Valavoju} \\ \vspace{1pt}
+    \small \raisebox{-0.1\height}{\faEnvelope}\ rahulvalavoju123@gmail.com ~$\cdot$~ \raisebox{-0.1\height}{\faPhone} +91 - 9391376603 ~$\cdot$~ \raisebox{-0.1\height}{\faLinkedin}\ \href{https://www.linkedin.com/in/rahul-valavoju/}{linkedin.com/in/rahul-valavoju/} ~$\cdot$~ \raisebox{-0.1\height}{\faGithub}\ \href{https://github.com/RAHULGIT99}{github.com/RAHULGIT99}
+\end{center}
+
+%-----------EDUCATION-----------%
+\section{Education}
+\vspace{-5pt}
+\begin{itemize}[leftmargin=*,label=\textbullet]
+    \item \textbf{B.Tech in Computer Science} \hfill \textbf{Keshav Memorial Institute Of Technology}
+    \newline Hyderabad, India \hfill Aug 2022 -- May 2026
+    \newline CGPA: 8.1/10
+    \item \textbf{M.P.C.} \hfill \textbf{Narayana Junior College}
+    \newline Hyderabad, India \hfill June 2020 -- May 2022
+    \newline Percentage: 94.8\%
+    \item \textbf{SSC} \hfill \textbf{Narayana Olympiad High School}
+    \newline Hyderabad, India \hfill June 2019 -- May 2020
+    \newline CGPA: 10/10
+\end{itemize}
+
+%-----------EXPERIENCE-----------%
+\section{Experience}
+\vspace{-5pt}
+\begin{itemize}[leftmargin=*,label=\textbullet]
+    \item \textbf{AI Intern} \hfill \textbf{Feuji}
+    \newline May 2025 – July 2025
+    \begin{itemize}[leftmargin=*,label=\textendash]
+        \item Engineered robust backend services for a Gate Management System, leveraging Spring Boot to manage access controls.
+        \item Designed and managed PostgreSQL databases, optimizing data storage and retrieval for critical supply chain operations.
+        \item Collaborated with a cross-functional team to design scalable, production-ready RESTful APIs, contributing to a 15\% improvement in system performance.
+    \end{itemize}
+\end{itemize}
+
+%-----------PROJECTS-----------%
+\section{Projects}
+\vspace{-5pt}
+\begin{itemize}[leftmargin=*,label=\textbullet]
+    \item \textbf{Smart Navigator \& Testing Assistant for Websites} \hfill \href{https://github.com/RAHULGIT99/samarth}{\faGithub}
+    \begin{itemize}[leftmargin=*,label=\textendash]
+        \item Developed a browser extension that generates website navigation mind maps using DFS-based scraping, enhancing site exploration efficiency by 30\%.
+        \item Engineered an AI-driven testing agent capable of performing automated user workflow testing via natural language chat commands, reducing manual testing effort.
+    \end{itemize}
+    \item \textbf{E-commerce Review Analysis Platform}
+    \begin{itemize}[leftmargin=*,label=\textendash]
+        \item Built an e-commerce aggregator platform that delivers concise, AI-powered summaries of customer reviews from diverse platforms.
+        \item Accelerated user decision-making by reducing manual review analysis time by an estimated 70\%, leveraging natural language processing.
+    \end{itemize}
+    \item \textbf{AI Powered Interview Assistant} \hfill \href{https://github.com/RAHULGIT99/samvaad}{\faGithub}
+    \begin{itemize}[leftmargin=*,label=\textendash]
+        \item Engineered an AI-driven interview assistant that simulates technical interviews, evaluates responses, and provides real-time, actionable feedback.
+        \item Integrated advanced Speech-to-Text (STT), Text-to-Speech (TTS), and Natural Language Processing (NLP) capabilities to comprehensively assess verbal responses and communication efficacy.
+        \item Developed a robust scoring algorithm to rate interview responses based on relevance, clarity, and confidence, enabling users to track and target skill improvement.
+    \end{itemize}
+\end{itemize}
+
+%-----------ACHIEVEMENTS-----------%
+\section{Achievements}
+\vspace{-5pt}
+\begin{itemize}[leftmargin=*,label=\textbullet]
+    \item Awarded 1st place for developing an AI-powered email summarization tool in collaboration with Datamatics, which reduced customer support response times by 20\% and boosted efficiency.
+    \item Achieved 1st place for designing and implementing an AI-powered interview assistant, significantly automating and streamlining the recruitment process.
+    \item Ranked among the top 15 out of 350+ participants for developing an e-commerce aggregator, enhancing user online shopping and decision-making processes.
+    \item Secured 4th place at the Feuji AI Hackathon for developing an innovative UI automation tool, capable of automated testing and generating dynamic website navigation mind maps.
+\end{itemize}
+
+%-----------SKILLS-----------%
+\section{Skills}
+\vspace{-5pt}
+\begin{itemize}[leftmargin=*,label=\textbullet]
+    \item \textbf{Programming Languages:} Java, Python, JavaScript, SQL
+    \item \textbf{Frameworks/Libraries:} Spring Boot, React.js, Node.js, Express.js, FastAPI
+    \item \textbf{Databases:} PostgreSQL, MongoDB
+    \item \textbf{Cloud Platforms:} AWS
+    \item \textbf{Tools \& Development:} Git, VS Code, Postman
+    \item \textbf{AI/ML:} Generative AI
+\end{itemize}
+
+%-------------------------------------------%
+\end{document}

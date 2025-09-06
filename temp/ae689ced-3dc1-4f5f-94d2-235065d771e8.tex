@@ -1,0 +1,201 @@
+%-------------------------
+% Resume in LaTeX
+% Author
+% License: MIT
+%------------------------
+
+\documentclass[a4paper,11pt]{article}
+
+%---- Required Packages ----
+\usepackage{latexsym}
+\usepackage{xcolor}
+\usepackage{float}
+\usepackage{ragged2e}
+\usepackage[empty]{fullpage}
+\usepackage{wrapfig}
+\usepackage{tabularx}
+\usepackage{titlesec}
+\usepackage{geometry}
+\usepackage{marvosym}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage{fontawesome5}
+\usepackage{multicol}
+\usepackage{graphicx}
+\usepackage{cfr-lm}
+\usepackage[T1]{fontenc}
+\usepackage[most]{tcolorbox}
+
+%---- Page Settings ----
+\geometry{left=1.4cm, top=0.8cm, right=1.2cm, bottom=1cm}
+\setlength{\multicolsep}{0pt}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% tcolorbox settings
+\tcbset{
+    frame code={},
+    center title,
+    left=0pt,
+    right=0pt,
+    top=0pt,
+    bottom=0pt,
+    colback=gray!20,
+    colframe=white,
+    width=\dimexpr\textwidth\relax,
+    enlarge left by=-2mm,
+    boxsep=4pt,
+    arc=0pt, outer arc=0pt,
+}
+
+\urlstyle{same}
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+%---- Section Formatting ----
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-7pt}]
+
+%---- Custom Commands ----
+\newcommand{\resumeItem}[2]{
+  \item{
+    \textbf{#1}{: #2}
+  }
+}
+
+\newcommand{\resumePOR}[3]{
+\vspace{0.5mm}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textit{\small{#3}} \\
+      {#2}
+    \end{tabular*}
+    \vspace{-2mm}
+}
+
+\newcommand{\resumeSubheading}[4]{
+\vspace{0.5mm}\item
+    \begin{tabular*}{0.98\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textit{\footnotesize{#4}} \\
+      \textit{\footnotesize{#3}} & \footnotesize{#2} \\
+    \end{tabular*}
+    \vspace{-2mm}
+}
+
+\newcommand{\resumeProject}[4]{
+\vspace{0.5mm}\item
+    \begin{tabular*}{0.98\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textit{\footnotesize{#3}} \\
+      \footnotesize{\textit{#2}} & \footnotesize{#4}
+    \end{tabular*}
+    \vspace{-2mm}
+}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=*,labelsep=0mm]}
+\newcommand{\resumeHeadingSkillStart}{\begin{itemize}[leftmargin=*,itemsep=1.7mm, rightmargin=2ex]}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=3ex,noitemsep,labelsep=1.2mm,itemsep=0mm]\small}
+
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}\vspace{2mm}}
+\newcommand{\resumeHeadingSkillEnd}{\end{itemize}\vspace{-2mm}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-2mm}}
+
+\newcommand{\cvsection}[1]{%
+\vspace{2mm}
+\begin{tcolorbox}
+    \textbf{\large #1}
+\end{tcolorbox}
+\vspace{-4mm}
+}
+
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}%
+\newcolumntype{R}{>{\raggedleft\arraybackslash}X}%
+\newcolumntype{C}{>{\centering\arraybackslash}X}%
+
+%---- Personal Info ----
+\newcommand{\name}{Rahul Valavoju}
+\newcommand{\phone}{9391376603}
+\newcommand{\emaila}{rahulvalavoju123@gmail.com}
+
+%-------------------------------------------
+\begin{document}
+\fontfamily{cmr}\selectfont
+
+%----------HEADING-----------------
+\begin{tabularx}{\linewidth}{L R}
+  \textbf{\Large \name} & {\footnotesize \faPhone\ +91-\phone} \\
+  \href{mailto:\emaila}{\footnotesize \faEnvelope\ \emaila} & \href{https://github.com/RAHULGIT99}{\footnotesize \faGithub\ RAHULGIT99} \\
+  & \href{https://www.linkedin.com/in/rahul-valavoju/}{\footnotesize \faLinkedin\ Rahul Valavoju}
+\end{tabularx}
+
+%-----------PROFESSIONAL SUMMARY-----------------
+\cvsection{Professional Summary}
+\begin{itemize}[leftmargin=3ex,noitemsep]
+    \item Highly motivated AI/ML enthusiast and Full Stack Developer with expertise in \textbf{Java, Python, Spring Boot, React.js, and NLP}. Proven ability to design, develop, and deploy scalable applications and AI models that drive efficiency and enhance user experience.
+\end{itemize}
+
+%-----------EDUCATION-----------
+\cvsection{Education}
+\resumeSubHeadingListStart
+    \resumeSubheading
+      {Keshav Memorial Institute Of Technology}{CGPA: 8.1}
+      {B.Tech in Computer Science}{2022 -- 2026}
+    \resumeSubheading
+      {Narayana Junior College}{Percentage: 94.8\%}
+      {M.P.C}{2020 -- 2022}
+    \resumeSubheading
+      {Narayana Olympiad High School}{CGPA: 10}
+      {SSC}{Up to 2020}
+\resumeSubHeadingListEnd
+
+%-----------TECHNICAL SKILLS-----------
+\cvsection{Technical Skills}
+\begin{itemize}[leftmargin=0.05in, label={}]
+    \small{\item{
+      \textbf{Programming Languages:} Java, Python, Javascript, SQL, HTML, CSS \\
+      \textbf{Frameworks:} Spring Boot, React.js, Node.js, Express.js, FastAPI \\
+      \textbf{Databases \& Cloud:} PostgreSQL, MongoDB, AWS (Basic) \\
+      \textbf{Developer Tools:} Git, VS Code, Postman, Docker \\
+      \textbf{AI/ML Technologies:} Machine Learning, NLP, Deep Learning, Prompt Engineering \\
+    }}
+\end{itemize}
+
+%-----------EXPERIENCE-----------
+\cvsection{Experience}
+\resumeSubHeadingListStart
+    \resumeSubheading
+      {AI Intern -- Feuji}{Hyderabad, India}
+      {AI/Backend Developer Intern}{May 2025 – July 2025}
+      \resumeItemListStart
+        \item Architected and developed robust \textbf{backend services} using \textbf{Spring Boot}.
+        \item Engineered and optimized \textbf{PostgreSQL} databases for supply chain operations.
+        \item Designed and implemented scalable \textbf{RESTful APIs}, improving performance.
+      \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\cvsection{Personal Projects}
+\resumeSubHeadingListStart
+    \resumeProject
+      {AI Powered Interview Assistant}{\href{https://github.com/RAHULGIT99/samvaad}{GitHub}}
+      {AI, NLP, Speech-to-Text, Text-to-Speech}{}
+      \resumeItemListStart
+        \item Built an \textbf{AI-driven interview assistant} with real-time feedback.
+        \item Integrated \textbf{STT, TTS, and NLP} for response analysis.
+        \item Developed a scoring algorithm for candidate evaluation.
+      \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%-----------ACHIEVEMENTS-----------
+\cvsection{Achievements \& Contributions}
+\resumeSubHeadingListStart
+\resumePOR{Awarded 1st place}{Datamatics Competition}{Year}
+\resumePOR{Achieved 1st place}{Recruitment Innovation Challenge}{Year}
+\resumePOR{Top 15 out of 350+ participants}{E-commerce Aggregator Development}{Year}
+\resumePOR{4th place}{Feuji AI Hackathon}{Year}
+\resumeSubHeadingListEnd
+
+\end{document}

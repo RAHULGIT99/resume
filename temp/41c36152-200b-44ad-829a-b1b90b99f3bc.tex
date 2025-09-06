@@ -1,0 +1,181 @@
+
+\documentclass[a4paper,11pt]{article}
+\usepackage{latexsym}
+\usepackage{xcolor}
+\usepackage{float}
+\usepackage{ragged2e}
+\usepackage[empty]{fullpage}
+\usepackage{wrapfig}
+\usepackage{lipsum}
+\usepackage{tabularx}
+\usepackage{titlesec}
+\usepackage{geometry}
+\usepackage{marvosym}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage{fontawesome5}
+\usepackage{multicol}
+\usepackage{graphicx}
+\usepackage{cfr-lm}
+\usepackage[T1]{fontenc}
+
+\setlength{\multicolsep}{0pt}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\geometry{left=1.4cm, top=0.8cm, right=1.2cm, bottom=1cm}
+
+\usepackage[most]{tcolorbox}
+\tcbset{
+    frame code={},
+    center title,
+    left=0pt,
+    right=0pt,
+    top=0pt,
+    bottom=0pt,
+    colback=gray!20,
+    colframe=white,
+    width=\dimexpr\textwidth\relax,
+    enlarge left by=-2mm,
+    boxsep=4pt,
+    arc=0pt,outer arc=0pt,
+}
+
+\urlstyle{same}
+\raggedright
+\setlength{\tabcolsep}{0in}
+\titleformat{\section}{
+    \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-7pt}]
+
+\newcommand{\resumeItem}[2]{
+  \item{
+    \textbf{#1}{\hspace{0.5mm}#2 \vspace{-0.5mm}}
+  }
+}
+\newcommand{\resumePOR}[3]{
+  \vspace{0.5mm}\item
+    \begin{tabular*}{0.97\textwidth}[t]{p{0.85\textwidth}@{\extracolsep{\fill}}r}
+      \textbf{#1}\hspace{0.3mm}#2 & \textit{\small{#3}}
+    \end{tabular*}\vspace{-2mm}
+}
+\newcommand{\resumeSubheading}[4]{
+  \vspace{0.5mm}\item
+    \begin{tabular*}{0.98\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textit{\footnotesize{#4}} \\
+      \textit{\footnotesize{#3}} & \footnotesize{#2}\\
+    \end{tabular*}\vspace{-2.4mm}
+}
+\newcommand{\resumeProject}[4]{
+  \vspace{0.5mm}\item
+    \begin{tabular*}{0.98\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textit{\footnotesize{#3}} \\
+      \footnotesize{\textit{#2}} & \footnotesize{#4}
+    \end{tabular*}\vspace{-2.4mm}
+}
+\newcommand{\resumeSubItem}[2]{\resumeItem{#1}{#2}\vspace{-4pt}}
+\renewcommand{\labelitemi}{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=*,labelsep=0mm]}
+\newcommand{\resumeHeadingSkillStart}{\begin{itemize}[leftmargin=*,itemsep=1.7mm, rightmargin=2ex]}
+\newcommand{\resumeItemListStart}{\begin{justify}\begin{itemize}[leftmargin=3ex, rightmargin=2ex, noitemsep,labelsep=1.2mm,itemsep=0mm]\small}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}\vspace{2mm}}
+\newcommand{\resumeHeadingSkillEnd}{\end{itemize}\vspace{-2mm}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\end{justify}\vspace{-2mm}}
+\newcommand{\cvsection}[1]{%
+    \vspace{2mm}
+    \begin{tcolorbox}
+        \textbf{\large #1}
+    \end{tcolorbox}
+    \vspace{-4mm}
+}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}%
+\newcolumntype{R}{>{\raggedleft\arraybackslash}X}%
+\newcolumntype{C}{>{\centering\arraybackslash}X}%
+
+\newcommand{\name}{Rahul Valavoju}
+\newcommand{\course}{B.Tech in Computer Science}
+\newcommand{\roll}{}
+\newcommand{\phone}{+91-9391376603}
+\newcommand{\emaila}{youremail@email.com}
+\newcommand{\emailb}{officialemail@iiitp.ac.in}
+\newcommand{\github}{https://github.com/RAHULGIT99}
+\newcommand{\linkedin}{https://www.linkedin.com/in/rahul-valavoju/}
+
+\begin{document}
+\fontfamily{cmr}\selectfont
+
+%----------HEADING-----------------
+\parbox{\linewidth}{
+\begin{tabularx}{\linewidth}{L r} \\
+  \textbf{\Large \name} & {\raisebox{0.0\height}{\footnotesize \faPhone}\ +91-\phone}\\
+  {Roll No.: \roll} & \href{mailto:\emaila}{\raisebox{0.0\height}{\footnotesize \faEnvelope}\ {\emaila}} \\
+  \course & \href{mailto:\emailb}{\raisebox{0.0\height}{\footnotesize \faEnvelope}\ {\emailb}}\\
+  {Indian Institute Of Information Technology, Pune} & \href{\github}{\raisebox{0.0\height}{\footnotesize \faGithub}\ {GitHub Profile}} \\
+  {} & \href{\linkedin}{\raisebox{0.0\height}{\footnotesize \faLinkedin}\ {LinkedIn Profile}}
+\end{tabularx}
+}
+
+\section{\textbf{Education}}
+\resumeSubHeadingListStart
+\resumeSubheading{Keshav Memorial Institute Of Technology}{8.1 CGPA}{B.Tech in Computer Science}{2022 – 2026}
+\resumeSubheading{Narayana Junior College}{94.8\%}{M.P.C}{2020 – 2022}
+\resumeSubheading{Narayana Olympiad High School}{10 CGPA}{SSC}{Up to 2020}
+\resumeSubHeadingListEnd
+\vspace{-5.5mm}
+\section{\textbf{Technical Skills and Interests}}
+\begin{itemize}[leftmargin=0.05in, label={}]
+\small{\item{
+\textbf{Languages}{: Java, Python, Javascript, SQL} \\
+\textbf{Developer Tools}{: Git, VS Code, Postman} \\
+\textbf{Frameworks}{: Spring Boot, React.js, Node.js, Express.js, FastAPI, Playwright} \\
+\textbf{Cloud Databases}{: PostgreSQL, MongoDB, AWS} \\
+\textbf{Areas Of Interest}{: Generative AI, Machine Learning} \\
+}}
+\end{itemize}
+\vspace{-16pt}
+\section{\textbf{Experience}}
+\resumeSubHeadingListStart
+\resumeSubheading{Feuji}{}{AI Intern}{May 2025 – July 2025}
+\vspace{-2.0mm}
+\resumeItemListStart
+\item {Designed and developed backend services for a real-world Gate Management System using Spring Boot.}
+\item {Implemented and managed PostgreSQL databases for efficient data storage and retrieval in the supply chain domain.}
+\resumeItemListEnd
+\vspace{-3.0mm}
+\resumeSubHeadingListEnd
+\vspace{-8.5mm}
+\section{\textbf{Personal Projects}}
+\resumeSubHeadingListStart
+\resumeProject{Smart Navigator \& Testing Assistant for Websites}{Browser extension creating website navigation mind maps and an AI-driven testing agent.}{}{}
+\resumeItemListStart
+\item {Built a browser extension that creates website navigation mind maps using DFS-based scraping, enabling seamless exploration of any site.}
+\item {Developed an AI-driven testing agent to perform automated testing of user workflows using chat-driven commands.}
+\resumeItemListEnd
+\vspace{-2mm}
+\resumeProject{E-commerce Review Analysis Platform}{E-commerce aggregator providing concise summaries of customer reviews from multiple platforms.}{}{}
+\resumeItemListStart
+\item {Developed an e-commerce aggregator that delivers concise summaries of customer reviews from multiple platforms.}
+\item {Enhanced user decision-making by significantly reducing the time required for manual review analysis.}
+\resumeItemListEnd
+\vspace{-2mm}
+\resumeProject{AI Powered Interview Assistant}{AI-driven interview assistant simulating interviews, evaluating responses, and providing real-time feedback.}{}{}
+\resumeItemListStart
+\item {Developed an AI-driven interview assistant that simulates interviews, evaluates responses, and provides real time feedback.}
+\item {Integrated speech-to-text, text-to-speech and natural language processing to assess verbal answers and communication skills.}
+\resumeItemListEnd
+\vspace{-2mm}
+\resumeSubHeadingListEnd
+\vspace{-5.5mm}
+\section{\textbf{Achievements}}
+\vspace{-0.4mm}
+\resumeSubHeadingListStart
+\resumePOR{1st Place - Email Summarization Tool}{: Secured 1st place for building an email summarization tool with Datamatics, cutting response times and boosting customer support efficiency.}{}
+\resumePOR{1st Place - Smart Interview Assistant}{: Secured 1st place for creating a smart interview assistant that automates and streamlines recruitment.}{}
+\resumePOR{Top 15 Ranking - E-commerce Aggregator}{: Ranked in top 15 out of 350+ for building an e-commerce aggregator to enhance user online shopping.}{}
+\resumePOR{4th Place - Feuji AI Hackathon}{: Achieved 4th place at the Feuji AI Hackathon for developing a UI automation tool that performs automated testing and generates website navigation mindmap.}{}
+\resumeSubHeadingListEnd
+\vspace{-5mm}
+\end{document}

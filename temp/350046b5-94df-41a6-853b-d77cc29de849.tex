@@ -1,0 +1,181 @@
+%-------------------------
+% Resume in Latex
+% Author : Audric Serador
+% Inspired by: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{fontawesome5}
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{graphicx}
+\usepackage{mwe} % for blindtext and example-image-a in example
+\usepackage{wrapfig}
+
+\input{glyphtounicode}
+
+% Custom font
+\usepackage[default]{lato}
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.6in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule\vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------%
+% Custom commands (re-defined from likely 'custom-commands' for self-containment)
+\newcommand{\resumeItem}[1]{\item\small{#1}}
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-1pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{#3} & \textit{#4} \\
+    \end{tabular*}\vspace{-2pt}
+}
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textit{#1} & \textit{#2} \\
+    \end{tabular*}\vspace{-2pt}
+}
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{#2} \\
+    \end{tabular*}\vspace{-2pt}
+}
+\newcommand{\resumeOrganizationHeading}[4]{
+  \vspace{-1pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{#3} & #4 \\
+    \end{tabular*}\vspace{-2pt}
+}
+\newcommand{\name}[1]{
+  \raggedright\textsf{\color{black}\Huge #1}\vspace{-4pt}
+}
+\newcommand{\address}[1]{
+  \raggedright\textsf{\color{darkgray}\small #1}\vspace{-7pt}
+}
+\newcommand{\social}[1]{
+  \raggedright\textsf{\color{darkgray}\small #1}\vspace{-10pt}
+}
+
+%-------------------------------------------%
+%%%%%%  RESUME STARTS HERE  %%%%%
+\begin{document}
+
+%----------HEADING----------%
+\name{Rahul Valavoju}
+\address{\faEnvelope\ rahulvalavoju123@gmail.com ~ \faPhone\ +91-9391376603}
+\social{\faGithub\ \href{https://github.com/RAHULGIT99}{RAHULGIT99} | \faLinkedin\ \href{https://www.linkedin.com/in/rahul-valavoju/}{rahul-valavoju}}
+
+%-----------SUMMARY-----------%
+\section{Summary}
+\begin{itemize}[leftmargin=0.15in, labelwidth=\dimexpr-\labelsep-\labelwidth\relax, nosep]
+    \item \small \textbf{Highly motivated Backend Engineer} with a strong foundation in designing, developing, and deploying robust, scalable server-side applications. Proficient in \textbf{Java, Spring Boot, Python, PostgreSQL, and AWS}, with proven expertise in building high-performance \textbf{RESTful APIs} and managing complex database systems.
+    \item \small Demonstrated ability to architect innovative solutions, optimize system performance, and collaborate effectively in agile development environments, driving significant improvements in efficiency and user experience. Seeking to leverage strong problem-solving skills and technical acumen in a challenging backend engineering role.
+\end{itemize}
+
+%-----------EDUCATION-----------%
+\section{Education}
+\begin{itemize}[leftmargin=0.15in, labelwidth=\dimexpr-\labelsep-\labelwidth\relax, nosep]
+    \resumeSubheading
+      {Keshav Memorial Institute Of Technology}{2022 -- 2026}
+      {B.Tech in Computer Science}{CGPA: 8.1}
+    \resumeSubheading
+      {Narayana Junior College}{2020 -- 2022}
+      {M.P.C. (Mathematics, Physics, Chemistry)}{Percentage: 94.8\%}
+    \resumeSubheading
+      {Narayana Olympiad High School}{Up to 2020}
+      {Secondary School Certificate (SSC)}{CGPA: 10}
+\end{itemize}
+
+%-----------EXPERIENCE-----------%
+\section{Experience}
+\begin{itemize}[leftmargin=0.15in, labelwidth=\dimexpr-\labelsep-\labelwidth\relax, nosep]
+    \resumeSubheading
+      {AI Intern}{May 2025 -- July 2025}
+      {Feuji}{Hyderabad, India}
+    \item \small Architected and developed robust backend services for a real-world Gate Management System utilizing \textbf{Spring Boot} and \textbf{Java}, enhancing operational efficiency and data flow.
+    \item \small Engineered and optimized \textbf{PostgreSQL} database schemas for efficient data storage and retrieval in critical supply chain domain applications, ensuring data integrity and performance.
+    \item \small Collaborated effectively within an agile team to design and implement scalable, production-ready \textbf{RESTful APIs}, significantly contributing to system performance optimization and reliability.
+\end{itemize}
+
+%-----------PROJECTS-----------%
+\section{Projects}
+\begin{itemize}[leftmargin=0.15in, labelwidth=\dimexpr-\labelsep-\labelwidth\relax, nosep]
+    \resumeSubheading
+      {AI Powered Interview Assistant}{\href{https://github.com/RAHULGIT99/samvaad}{GitHub}}
+      {}{Technologies: AI, NLP, STT, TTS, MERN}
+    \item \small Architected and implemented an \textbf{AI-driven interview assistant} that simulates realistic interview scenarios, evaluates candidate responses, and delivers instantaneous, personalized feedback.
+    \item \small Integrated advanced \textbf{Speech-to-Text (STT), Text-to-Speech (TTS), and Natural Language Processing (NLP)} technologies to accurately assess verbal communication skills and answer relevance.
+    \item \small Developed a sophisticated scoring algorithm to objectively rate answers based on relevance, clarity, and confidence, providing users with quantifiable metrics for tracking continuous improvement.
+    
+    \resumeSubheading
+      {Smart Navigator \& Testing Assistant for Websites}{\href{https://github.com/RAHULGIT99/samarth}{GitHub}}
+      {}{Technologies: Python, Web Scraping, AI}
+    \item \small Developed a browser extension leveraging \textbf{Depth-First Search (DFS)} based scraping to dynamically generate website navigation mind maps, enhancing site exploration efficiency by an estimated \textbf{30\%}.
+    \item \small Engineered an \textbf{AI-powered testing agent} capable of performing automated end-to-end testing of user workflows through natural language chat commands, significantly reducing manual testing effort and improving test coverage.
+    
+    \resumeSubheading
+      {E-commerce Review Analysis Platform}{}
+      {}{Technologies: Data Aggregation, NLP}
+    \item \small Created an \textbf{E-commerce Aggregator platform} that processes and synthesizes customer reviews from diverse online platforms, delivering concise, actionable summaries.
+    \item \small Significantly enhanced user decision-making by optimizing review analysis workflow, improving efficiency by an estimated \textbf{40\%} and boosting user satisfaction.
+\end{itemize}
+
+%-----------SKILLS-----------%
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.15in, labelwidth=\dimexpr-\labelsep-\labelwidth\relax, nosep]
+    \item \small \textbf{Programming Languages:} Java, Python, JavaScript, SQL
+    \item \small \textbf{Frameworks \& Libraries:} Spring Boot, Node.js, Express.js, FastAPI, React.js
+    \item \small \textbf{Databases \& Cloud:} PostgreSQL, MongoDB, AWS
+    \item \small \textbf{Developer Tools:} Git, VS Code, Postman
+    \item \small \textbf{Key Technologies:} Generative AI, Natural Language Processing (NLP), RESTful APIs, Web Scraping
+\end{itemize}
+
+%-----------ACHIEVEMENTS-----------%
+\section{Awards \& Achievements}
+\begin{itemize}[leftmargin=0.15in, labelwidth=\dimexpr-\labelsep-\labelwidth\relax, nosep]
+    \item \small Awarded \textbf{1st place at Datamatics} for developing an \textbf{AI-powered email summarization tool}, which reduced customer support response times by an estimated \textbf{25\%} and significantly boosted operational efficiency.
+    \item \small Achieved \textbf{1st place} for engineering an intelligent interview assistant that automates candidate screening and streamlines recruitment processes, improving hiring efficiency by \textbf{15\%}.
+    \item \small Recognized in the \textbf{top 5\%} (15 out of 350+ participants) for pioneering an \textbf{e-commerce aggregator platform} that enriches the online shopping experience and facilitates informed purchasing decisions.
+    \item \small Secured \textbf{4th place at the Feuji AI Hackathon} for innovating a UI automation tool, adept at automated testing and dynamic generation of website navigation mind maps, enhancing test coverage and user experience.
+\end{itemize}
+
+%-------------------------------------------%
+\end{document}

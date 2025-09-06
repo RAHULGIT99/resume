@@ -1,0 +1,161 @@
+%-------------------------
+% Resume in Latex
+% Author : Audric Serador
+% Inspired by: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{fontawesome5}
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+% Custom font
+\usepackage[default]{lato}
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+\vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule\vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------%
+% Custom commands
+% NOTE: No custom commands (e.g., \newcommand) are introduced as per instructions.
+% Standard LaTeX environments and commands are used.
+
+\begin{document}
+
+%-------------------------------------------%
+%%%%%%  RESUME STARTS HERE  %%%%%
+
+%----------HEADING----------%
+\begin{center}
+    \textbf{\Large \color{black} Rahul Valavoju} \\ \vspace{2pt}
+    \small
+    \href{mailto:rahulvalavoju123@gmail.com}{\faEnvelope\ rahulvalavoju123@gmail.com} \quad \textbar \quad
+    \faPhone\ +91 - 9391376603 \quad \textbar \quad
+    \href{https://www.linkedin.com/in/rahul-valavoju/}{\faLinkedin\ linkedin.com/in/rahul-valavoju/} \quad \textbar \quad
+    \href{https://github.com/RAHULGIT99}{\faGithub\ github.com/RAHULGIT99}
+\end{center}
+
+%-----------EDUCATION-----------%
+\section*{Education}
+\begin{itemize}[leftmargin=*,labelsep=0.5em]
+    \item
+    \begin{tabular*}{0.96\textwidth}{l@{\extracolsep{\fill}}r}
+        \textbf{B.Tech in Computer Science} & \textbf{2026} \\
+        Keshav Memorial Institute Of Technology & CGPA: 8.1 \\
+    \end{tabular*}\vspace{-7pt}
+    \item
+    \begin{tabular*}{0.96\textwidth}{l@{\extracolsep{\fill}}r}
+        \textbf{M.P.C} & \textbf{2022} \\
+        Narayana Junior College & Percentage: 94.8\% \\
+    \end{tabular*}\vspace{-7pt}
+    \item
+    \begin{tabular*}{0.96\textwidth}{l@{\extracolsep{\fill}}r}
+        \textbf{SSC} & \textbf{2020} \\
+        Narayana Olympiad High School & CGPA: 10 \\
+    \end{tabular*}\vspace{-7pt}
+\end{itemize}
+
+%-----------EXPERIENCE-----------%
+\section*{Experience}
+\begin{itemize}[leftmargin=*,labelsep=0.5em]
+    \item
+    \begin{tabular*}{0.96\textwidth}{l@{\extracolsep{\fill}}r}
+        \textbf{AI Intern} & \textbf{May 2025 – July 2025} \\
+        Feuji & \\
+    \end{tabular*}\vspace{-7pt}
+    \begin{itemize}[label=$\circ$, leftmargin=1.5em, itemsep=0.5pt]
+        \item Designed and developed robust backend services for a real-world Gate Management System utilizing \textbf{Spring Boot}, significantly improving operational workflows.
+        \item Implemented and managed high-performance \textbf{PostgreSQL} databases, ensuring efficient data storage and retrieval within a supply chain domain.
+        \item Collaborated effectively with the development team to architect scalable, production-ready \textbf{APIs} and optimize overall system performance.
+    \end{itemize}
+\end{itemize}
+
+%-----------PROJECTS-----------%
+\section*{Projects}
+\begin{itemize}[leftmargin=*,labelsep=0.5em]
+    \item
+    \begin{tabular*}{0.96\textwidth}{l@{\extracolsep{\fill}}r}
+        \textbf{AI Powered Interview Assistant} & \href{https://github.com/RAHULGIT99/samvaad}{\faGithub\ github.com/RAHULGIT99/samvaad} \\
+    \end{tabular*}\vspace{-7pt}
+    \begin{itemize}[label=$\circ$, leftmargin=1.5em, itemsep=0.5pt]
+        \item Developed an advanced \textbf{AI-driven interview assistant} that simulates realistic interview scenarios, evaluates responses, and provides immediate, constructive feedback.
+        \item Integrated cutting-edge \textbf{speech-to-text}, \textbf{text-to-speech}, and \textbf{Natural Language Processing (NLP)} functionalities to comprehensively assess verbal answers and communication proficiency.
+        \item Designed and implemented a sophisticated scoring algorithm to rate answers based on relevance, clarity, and confidence, empowering users to track and improve their performance effectively.
+    \end{itemize}
+    \vspace{4pt}
+    \item
+    \begin{tabular*}{0.96\textwidth}{l@{\extracolsep{\fill}}r}
+        \textbf{E-commerce Review Analysis Platform} & \href{https://github.com/RAHULGIT99/MERN-PROJECT}{\faGithub\ github.com/RAHULGIT99/MERN-PROJECT} \\
+    \end{tabular*}\vspace{-7pt}
+    \begin{itemize}[label=$\circ$, leftmargin=1.5em, itemsep=0.5pt]
+        \item Developed a full-stack e-commerce aggregator leveraging the \textbf{MERN stack} to collect and deliver concise summaries of customer reviews from multiple platforms.
+        \item Integrated \textbf{NLP} techniques to process and aggregate diverse customer feedback, significantly enhancing user decision-making by streamlining review analysis.
+    \end{itemize}
+    \vspace{4pt}
+    \item
+    \begin{tabular*}{0.96\textwidth}{l@{\extracolsep{\fill}}r}
+        \textbf{Diabetes Risk Prediction System} & \href{https://github.com/RAHULGIT99/Diabetic-App}{\faGithub\ github.com/RAHULGIT99/Diabetic-App} \\
+    \end{tabular*}\vspace{-7pt}
+    \begin{itemize}[label=$\circ$, leftmargin=1.5em, itemsep=0.5pt]
+        \item Developed a cross-platform mobile application to predict diabetes risk using various \textbf{Machine Learning algorithms}.
+        \item Achieved reliable prediction accuracy through robust model implementation, providing users with a proactive tool for early health assessment.
+    \end{itemize}
+\end{itemize}
+
+%-----------ACHIEVEMENTS-----------%
+\section*{Achievements}
+\begin{itemize}[label=$\circ$, leftmargin=1.5em, itemsep=0.5pt]
+    \item Secured \textbf{1st place} for building an email summarization tool with Datamatics, effectively cutting response times and boosting customer support efficiency.
+    \item Achieved \textbf{1st place} for creating a smart interview assistant that automates and streamlines recruitment processes.
+    \item Ranked in the \textbf{top 15 out of 350+} participants for building an e-commerce aggregator to enhance user online shopping experiences.
+    \item Awarded \textbf{4th place} at the Feuji AI Hackathon for developing a UI automation tool capable of performing automated testing and generating website navigation mindmaps.
+\end{itemize}
+
+%-----------SKILLS-----------%
+\section*{Skills}
+\begin{itemize}[leftmargin=*,labelsep=0.5em,itemsep=0.5pt]
+    \item \textbf{Programming Languages:} Java, Python, Javascript, SQL, HTML, CSS
+    \item \textbf{Frameworks/Libraries:} Spring Boot, React.js, Node.js, Express.js, FastAPI
+    \item \textbf{Databases:} PostgreSQL, MongoDB
+    \item \textbf{Cloud/Tools:} AWS (basic), Git, VS Code, Postman
+    \item \textbf{AI/ML:} Machine Learning, Natural Language Processing
+\end{itemize}
+
+%-------------------------------------------%
+\end{document}

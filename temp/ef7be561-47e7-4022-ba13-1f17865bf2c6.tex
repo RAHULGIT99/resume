@@ -1,0 +1,278 @@
+%-------------------------
+% Resume in Latex
+% Author
+% License : MIT
+%------------------------
+
+%---- Required Packages and Functions ----
+
+\documentclass[a4paper,11pt]{article}
+\usepackage{latexsym}
+\usepackage{xcolor}
+\usepackage{float}
+\usepackage{ragged2el}
+\usepackage[empty]{fullpage}
+\usepackage{wrapfig}
+\usepackage{lipsum}
+\usepackage{tabularx}
+\usepackage{titlesec}
+\usepackage{geometry}
+\usepackage{marvosym}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage{fontawesome5}
+\usepackage{multicol}
+\usepackage{graphicx}
+\usepackage{cfr-lm}
+\usepackage[T1]{fontenc}
+\setlength{\multicolsep}{0pt} 
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\geometry{left=1.4cm, top=0.8cm, right=1.2cm, bottom=1cm}
+% Adjust margins
+%\addtolength{\oddsidemargin}{-0.5in}
+%\addtolength{\evensidemargin}{-0.5in}
+%\addtolength{\textwidth}{1in}
+\usepackage[most]{tcolorbox}
+\tcbset{
+    frame code={}
+    center title,
+    left=0pt,
+    right=0pt,
+    top=0pt,
+    bottom=0pt,
+    colback=gray!20,
+    colframe=white,
+    width=\dimexpr\textwidth\relax,
+    enlarge left by=-2mm,
+    boxsep=4pt,
+    arc=0pt,outer arc=0pt,
+}
+
+\urlstyle{same}
+
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-7pt}]
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[2]{
+  \item{
+    \textbf{#1}{\hspace{0.5mm}#2 \vspace{-0.5mm}}
+  }
+}
+
+\newcommand{\resumePOR}[3]{
+\vspace{0.5mm}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1}\hspace{0.3mm}#2 & \textit{\small{#3}} 
+    \end{tabular*}
+    \vspace{-2mm}
+}
+
+\newcommand{\resumeSubheading}[4]{
+\vspace{0.5mm}\item
+    \begin{tabular*}{0.98\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textit{\footnotesize{#4}} \\
+      \textit{\footnotesize{#3}} &  \footnotesize{#2}\\
+    \end{tabular*}
+    \vspace{-2.4mm}
+}
+
+\newcommand{\resumeProject}[4]{
+\vspace{0.5mm}\item
+    \begin{tabular*}{0.98\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textit{\footnotesize{#3}} \\
+      \footnotesize{\textit{#2}} & \footnotesize{#4}
+    \end{tabular*}
+    \vspace{-2.4mm}
+}
+
+\newcommand{\resumeSubItem}[2]{\resumeItem{#1}{#2}\vspace{-4pt}}
+
+% \renewcommand{\labelitemii}{$\circ$}
+\renewcommand{\labelitemi}{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=*,labelsep=0mm]}
+\newcommand{\resumeHeadingSkillStart}{\begin{itemize}[leftmargin=*,itemsep=1.7mm, rightmargin=2ex]}
+\newcommand{\resumeItemListStart}{\begin{justify}\begin{itemize}[leftmargin=3ex, rightmargin=2ex, noitemsep,labelsep=1.2mm,itemsep=0mm]\small}
+
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}\vspace{2mm}}
+\newcommand{\resumeHeadingSkillEnd}{\end{itemize}\vspace{-2mm}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\end{justify}\vspace{-2mm}}
+\newcommand{\cvsection}[1]{%
+\vspace{2mm}
+\begin{tcolorbox}
+    \textbf{\large #1}
+\end{tcolorbox}
+    \vspace{-4mm}
+}
+
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}%
+\newcolumntype{R}{>{\raggedleft\arraybackslash}X}%
+\newcolumntype{C}{>{\centering\arraybackslash}X}%
+%---- End of Packages and Functions ------
+
+%-------------------------------------------
+%%%%%%  CV STARTS HERE  %%%%%%%%%%%
+%%%%%% DEFINE ELEMENTS HERE %%%%%%%
+
+
+\begin{document}
+\fontfamily{cmr}\selectfont
+%----------HEADING-----------------
+% Customized header to fit extracted contact information and remove placeholder logo/fields.
+\parbox{\dimexpr\linewidth\relax}{ 
+\begin{tabularx}{\linewidth}{L r} 
+  \textbf{\Large Rahul Valavoju} & {\raisebox{0.0\height}{\footnotesize \faPhone}\ +91-9391376603}\\
+  \href{mailto:rahulvalavoju123@gmail.com}{\raisebox{0.0\height}{\footnotesize \faEnvelope}\ {rahulvalavoju123@gmail.com}} &  \href{https://github.com/RAHULGIT99}{\raisebox{0.0\height}{\footnotesize \faGithub}\ {RAHULGIT99}} \\
+  & \href{https://www.linkedin.com/in/rahul-valavoju/}{\raisebox{0.0\height}{\footnotesize \faLinkedin}\ {LinkedIn Profile}}
+\end{tabularx}
+}
+
+%-----------PROFESSIONAL SUMMARY-----------------
+\section{\textbf{Professional Summary}}
+  \resumeItemListStart
+    \item Highly motivated and results-driven **Backend Engineer** and **AI/ML enthusiast** with a solid foundation in **Java**, **Python**, and **Spring Boot**. Experienced in designing and developing **scalable backend microservices**, **RESTful APIs**, and managing **relational (PostgreSQL)** and **NoSQL (MongoDB)** databases. Proficient in leveraging **Generative AI** and **Natural Language Processing (NLP)** to build intelligent solutions and automate complex processes. Eager to contribute to innovative projects in backend development and artificial intelligence, focusing on performance optimization and robust system architecture.
+  \resumeItemListEnd
+\vspace{-5.5mm}
+
+%-----------EXPERIENCE-----------------
+\section{\textbf{Experience}}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {AI Intern - Feuji}{Hyderabad, India}
+      {AI/Backend Developer Intern}{May 2025 – July 2025}
+      \vspace{-2.0mm}
+      \resumeItemListStart
+    \item Architected and developed robust **backend microservices** for a real-world Gate Management System, utilizing **Spring Boot** and **RESTful APIs** to ensure high availability and efficient data flow.
+    \item Engineered and managed **PostgreSQL databases** to ensure efficient data storage, retrieval, and integrity within a complex **supply chain** domain, optimizing data operations.
+    \item Collaborated effectively with cross-functional teams to design **scalable, production-ready APIs** and optimize overall system performance, enhancing application responsiveness by identifying and resolving bottlenecks.
+    \resumeItemListEnd
+  \resumeSubHeadingListEnd
+\vspace{-8.5mm}
+
+%-----------PROJECTS-----------------
+\section{\textbf{Personal Projects}}
+\resumeSubHeadingListStart
+
+    \resumeProject
+      {Smart Navigator \& Testing Assistant for Websites} %Project Name
+      {Browser Extension, AI-Driven Testing, DFS, Web Scraping} % Keywords / Technologies
+      {https://github.com/RAHULGIT99/samarth} % GitHub link
+      {} % Empty for dates, as it's a link and not a date
+
+      \resumeItemListStart
+        \item Developed a **browser extension** that dynamically generates website navigation mind maps using **Depth-First Search (DFS)-based scraping**, facilitating intuitive and seamless site exploration.
+        \item Created an **AI-driven testing agent** capable of performing automated testing of user workflows through natural language chat-driven commands, significantly improving testing efficiency and coverage.
+        \item {Technologies used: \textbf{Python}, \textbf{JavaScript}, **Natural Language Processing (NLP)**, Browser APIs}
+    \resumeItemListEnd
+    \vspace{-2mm}
+    
+    \resumeProject
+      {E-commerce Review Analysis Platform} %Project Name
+      {E-commerce Aggregator, Review Summarization, MERN Stack} % Keywords / Technologies
+      {https://github.com/RAHULGIT99/MERN-PROJECT} % GitHub link
+      {} % Empty for dates, as it's a link and not a date
+
+      \resumeItemListStart
+        \item Engineered a comprehensive **e-commerce aggregator platform** that provides concise, AI-generated summaries of customer reviews from diverse online platforms, streamlining market analysis.
+        \item Enhanced user decision-making processes by significantly reducing the time and effort required for manual review analysis, improving overall product evaluation efficiency.
+        \item {Technologies used: \textbf{MongoDB}, \textbf{Express.js}, \textbf{React.js}, \textbf{Node.js} (**MERN Stack**), **Natural Language Processing (NLP)**}
+    \resumeItemListEnd
+    \vspace{-2mm}
+    
+    \resumeProject
+      {AI Powered Interview Assistant} %Project Name
+      {Interview Simulation, AI/ML, NLP, Speech-to-Text} % Keywords / Technologies
+      {https://github.com/RAHULGIT99/samvaad} % GitHub link
+      {} % Empty for dates, as it's a link and not a date
+
+      \resumeItemListStart
+        \item Developed an **AI-driven interview assistant** that simulates realistic interview scenarios, evaluates responses, and delivers real-time, actionable feedback to users.
+        \item Integrated **Speech-to-Text**, **Text-to-Speech**, and **Natural Language Processing (NLP)** capabilities to comprehensively assess verbal answers, communication skills, and sentiment.
+        \item Designed and implemented a sophisticated scoring algorithm to objectively rate answers based on relevance, clarity, and confidence, empowering users to track and enhance their interview performance.
+        \item {Technologies used: \textbf{Python}, **NLP Libraries**, **Speech Recognition APIs**, **Generative AI** principles}
+    \resumeItemListEnd
+    \vspace{-2mm}
+      
+  \resumeSubHeadingListEnd
+\vspace{-5.5mm}
+
+
+%-----------Technical skills-----------------
+\section{\textbf{Technical Skills and Interests}}
+  \begin{itemize}[leftmargin=0.05in, label={}]
+    \small{\item{
+      \textbf{Programming Languages}{: } Java, Python, JavaScript, SQL \\
+      \textbf{Frameworks}{: } Spring Boot, React.js, Node.js, Express.js, FastAPI \\
+      \textbf{AI/ML \& Data Science}{: } Generative AI, Natural Language Processing (NLP), Machine Learning Concepts, Deep Learning Fundamentals\\
+      \textbf{Databases}{: } PostgreSQL, MongoDB \\
+      \textbf{Cloud Platforms}{: } AWS \\
+      \textbf{Developer Tools}{: } Git, VS Code, Postman, Docker, IntelliJ IDEA \\
+      \textbf{Core Concepts}{: } RESTful APIs, Microservices Architecture, System Design, Data Structures \& Algorithms, Object-Oriented Programming (OOP), Scalability, Asynchronous Programming
+    }}
+  \end{itemize}
+  \vspace{-16pt}
+
+
+%-----------EDUCATION-----------
+\section{\textbf{Education}}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Keshav Memorial Institute Of Technology, Hyderabad}{CGPA: 8.1}
+      {B.Tech in Computer Science}{2022 – 2026}
+    \resumeSubheading
+      {Narayana Junior College, Hyderabad}{Percentage: 94.8\%}
+      {M.P.C. (Mathematics, Physics, Chemistry)}{2020 – 2022}
+    \resumeSubheading
+      {Narayana Olympiad High School, Hyderabad}{CGPA: 10}
+      {Secondary School Certificate (SSC)}{Up to 2020}
+  \resumeSubHeadingListEnd
+\vspace{-5.5mm}
+
+
+%-----------Achievements-----------------
+\section{\textbf{Achievements}}
+\vspace{-0.4mm}
+\resumeSubHeadingListStart
+\resumePOR{1st Place Award }{Datamatics AI Innovation Challenge}
+    {2023} 
+    \resumeItemListStart
+        \item Developed an **AI-powered email summarization tool**, which significantly **reduced response times** and **boosted customer support efficiency**.
+    \resumeItemListEnd
+    
+\resumePOR{1st Place Award }{Smart Interview Assistant Hackathon}
+    {2023} 
+    \resumeItemListStart
+        \item Spearheaded the creation of an **AI-driven smart interview assistant**, automating and streamlining the recruitment process through intelligent evaluation.
+    \resumeItemListEnd
+    
+\resumePOR{Top 15 Ranking (out of 350+ participants) }{E-commerce Aggregator Development Challenge}
+    {2023} 
+    \resumeItemListStart
+        \item Recognized for developing a robust **e-commerce review aggregation platform**, significantly enhancing user online shopping experiences through concise data synthesis.
+    \end{resumeItemListStart}
+
+\resumePOR{4th Place Award }{Feuji AI Hackathon}
+    {2025} 
+    \resumeItemListStart
+        \item Innovated a **UI automation tool** designed for **automated testing** and generating intuitive **website navigation mind maps**, showcasing practical AI application.
+    \end{resumeItemListStart}
+
+\resumeSubHeadingListEnd
+\vspace{-5mm}
+
+
+%-------------------------------------------
+\end{document}

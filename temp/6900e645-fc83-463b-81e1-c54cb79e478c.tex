@@ -1,0 +1,137 @@
+%-------------------------
+% Resume in Latex
+% Author : Audric Serador
+% Inspired by: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{fontawesome5}
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+% Custom font
+\usepackage[default]{lato}
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+\vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule\vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------%
+% Custom commands
+\begin{document}
+
+%-------------------------------------------%
+%%%%%%  RESUME STARTS HERE  %%%%%
+
+%----------HEADING----------%
+\begin{center}
+    {\Huge \scshape Rahul Valavoju} \\ \vspace{1pt}
+    rahulvalavoju123@gmail.com $|$ +91-9391376603 $|$ \href{https://github.com/RAHULGIT99}{\faGithub \ GitHub} $|$ \href{https://www.linkedin.com/in/rahul-valavoju/}{\faLinkedin \ LinkedIn}
+\end{center}
+
+%-----------SUMMARY-----------%
+\section{Summary}
+\begin{itemize}[leftmargin=0.15in, rightmargin=0.15in, label={}]
+    \item Highly motivated Computer Science student with a strong foundation in Artificial Intelligence, Machine Learning, and Full-Stack Development. Proven ability to design, develop, and deploy scalable applications and systems using modern technologies like Spring Boot, React.js, and PostgreSQL. Eager to leverage strong problem-solving skills and technical expertise to drive innovation and contribute to challenging projects.
+\end{itemize}
+
+%-----------EDUCATION-----------%
+\section{Education}
+\begin{itemize}[leftmargin=0.15in, rightmargin=0.15in]
+    \item \textbf{Keshav Memorial Institute Of Technology} \hfill \textbf{2022 – 2026} \\
+    B.Tech in Computer Science \hfill CGPA: 8.1
+    \item \textbf{Narayana Junior College} \hfill \textbf{2020 – 2022} \\
+    M.P.C \hfill Percentage: 94.8\%
+    \item \textbf{Narayana Olympiad High School} \hfill \textbf{Up to 2020} \\
+    SSC \hfill CGPA: 10
+\end{itemize}
+
+%-----------EXPERIENCE-----------%
+\section{Experience}
+\begin{itemize}[leftmargin=0.15in, rightmargin=0.15in]
+    \item \textbf{AI Intern} \hfill \textbf{May 2025 – July 2025} \\
+    \textbf{Feuji} \\
+    \begin{itemize}[leftmargin=0.15in, label=\textbullet]
+        \item Architected and developed robust backend services for a real-world Gate Management System, leveraging \textbf{Spring Boot} for high performance and scalability.
+        \item Engineered and optimized \textbf{PostgreSQL} database schemas for efficient data storage and retrieval within the supply chain domain, ensuring data integrity and rapid access.
+        \item Collaborated effectively with cross-functional teams to design, implement, and deploy scalable, production-ready \textbf{RESTful APIs}, significantly optimizing overall system performance.
+    \end{itemize}
+\end{itemize}
+
+%-----------PROJECTS-----------%
+\section{Projects}
+\begin{itemize}[leftmargin=0.15in, rightmargin=0.15in]
+    \item \textbf{Diabetes Risk Prediction System} \hfill \href{https://github.com/RAHULGIT99/Diabetic-App}{\faGithub \ GitHub} \\
+    \begin{itemize}[leftmargin=0.15in, label=\textbullet]
+        \item Engineered a cross-platform mobile application utilizing \textbf{Machine Learning (ML)} algorithms to accurately predict diabetes risk.
+        \item Implemented advanced \textbf{ML algorithms}, achieving a validated accuracy for early risk assessment and enabling proactive health management.
+    \end{itemize}
+    \item \textbf{E-commerce Review Analysis Platform} \hfill \href{https://github.com/RAHULGIT99/MERN-PROJECT}{\faGithub \ GitHub} \\
+    \begin{itemize}[leftmargin=0.15in, label=\textbullet]
+        \item Developed a full-stack e-commerce aggregator platform using \textbf{MERN stack} (\textbf{MongoDB}, \textbf{Express.js}, \textbf{React.js}, \textbf{Node.js}) that delivers concise, \textbf{AI-powered} summaries of customer reviews from diverse online platforms.
+        \item Streamlined user decision-making processes by significantly reducing manual review analysis time, thereby enhancing the online shopping experience.
+    \end{itemize}
+    \item \textbf{AI Powered Interview Assistant} \hfill \href{https://github.com/RAHULGIT99/samvaad}{\faGithub \ GitHub} \\
+    \begin{itemize}[leftmargin=0.15in, label=\textbullet]
+        \item Spearheaded the development of an \textbf{AI-driven interview assistant} capable of simulating realistic interviews and providing real-time, actionable feedback.
+        \item Integrated cutting-edge \textbf{Speech-to-Text (STT)}, \textbf{Text-to-Speech (TTS)}, and \textbf{Natural Language Processing (NLP)} technologies to comprehensively assess verbal responses and communication efficacy.
+        \item Devised a sophisticated scoring algorithm to objectively rate candidate answers based on relevance, clarity, and confidence, fostering continuous user improvement and skill development.
+    \end{itemize}
+\end{itemize}
+
+%-----------SKILLS-----------%
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.15in, rightmargin=0.15in]
+    \item \textbf{Programming Languages:} Java, Python, JavaScript, SQL, HTML, CSS
+    \item \textbf{Frameworks \& Libraries:} Spring Boot, React.js, Node.js, Express.js, FastAPI
+    \item \textbf{Databases \& Cloud:} PostgreSQL, MongoDB, AWS (Basic Proficiency)
+    \item \textbf{Developer Tools:} Git, VS Code, Postman
+    \item \textbf{AI/ML Technologies:} Machine Learning, Natural Language Processing
+\end{itemize}
+
+%-----------ACCOMPLISHMENTS-----------%
+\section{Accomplishments \& Contributions}
+\begin{itemize}[leftmargin=0.15in, rightmargin=0.15in]
+    \item Awarded \textbf{1st place} in a Datamatics competition for developing an \textbf{AI-powered email summarization tool}, which significantly reduced customer response times and enhanced overall customer support efficiency.
+    \item Achieved \textbf{1st place} for architecting an intelligent \textbf{interview assistant} that automates and streamlines the recruitment process, improving candidate screening and evaluation.
+    \item Ranked within the \textbf{Top 15 out of 350+ participants} for developing an innovative \textbf{e-commerce aggregator}, designed to optimize and enhance the user online shopping experience.
+    \item Secured \textbf{4th place} at the \textbf{Feuji AI Hackathon} for innovating a \textbf{UI automation tool} that performs comprehensive automated testing and generates dynamic website navigation mindmaps, enhancing testing efficiency.
+\end{itemize}
+
+%-------------------------------------------%
+\end{document}

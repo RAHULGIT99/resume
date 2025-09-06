@@ -1,0 +1,284 @@
+%-------------------------
+% Resume in Latex
+% Author
+% License : MIT
+%------------------------
+
+%---- Required Packages and Functions ----
+
+\documentclass[a4paper,11pt]{article}
+\usepackage{latexsym}
+\usepackage{xcolor}
+\usepackage{float}
+\usepackage{ragged2e}
+\usepackage[empty]{fullpage}
+\usepackage{wrapfig}
+\usepackage{lipsum}
+\usepackage{tabularx}
+\usepackage{titlesec}
+\usepackage{geometry}
+\usepackage{marvosym}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage{fontawesome5}
+\usepackage{multicol}
+\usepackage{graphicx}
+\usepackage{cfr-lm}
+\usepackage[T1]{fontenc}
+\setlength{\multicolsep}{0pt} 
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\geometry{left=1.4cm, top=0.8cm, right=1.2cm, bottom=1cm}
+% Adjust margins
+%\addtolength{\oddsidemargin}{-0.5in}
+%\addtolength{\evensidemargin}{-0.5in}
+%\addtolength{\textwidth}{1in}
+\usepackage[most]{tcolorbox}
+\tcbset{
+    frame code={}
+    center title,
+    left=0pt,
+    right=0pt,
+    top=0pt,
+    bottom=0pt,
+    colback=gray!20,
+    colframe=white,
+    width=\dimexpr\textwidth\relax,
+    enlarge left by=-2mm,
+    boxsep=4pt,
+    arc=0pt,outer arc=0pt,
+}
+
+\urlstyle{same}
+
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-7pt}]
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[2]{
+  \item{
+    \textbf{#1}{\hspace{0.5mm}#2 \vspace{-0.5mm}}
+  }
+}
+
+\newcommand{\resumePOR}[3]{
+\vspace{0.5mm}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1}\hspace{0.3mm}#2 & \textit{\small{#3}} 
+    \end{tabular*}
+    \vspace{-2mm}
+}
+
+\newcommand{\resumeSubheading}[4]{
+\vspace{0.5mm}\item
+    \begin{tabular*}{0.98\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textit{\footnotesize{#4}} \\
+      \textit{\footnotesize{#3}} &  \footnotesize{#2}\\
+    \end{tabular*}
+    \vspace{-2.4mm}
+}
+
+\newcommand{\resumeProject}[4]{
+\vspace{0.5mm}\item
+    \begin{tabular*}{0.98\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textit{\footnotesize{#3}} \\
+      \footnotesize{\textit{#2}} & \footnotesize{#4}
+    \end{tabular*}
+    \vspace{-2.4mm}
+}
+
+\newcommand{\resumeSubItem}[2]{\resumeItem{#1}{#2}\vspace{-4pt}}
+
+% \renewcommand{\labelitemii}{$\circ$}
+\renewcommand{\labelitemi}{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=*,labelsep=0mm]}
+\newcommand{\resumeHeadingSkillStart}{\begin{itemize}[leftmargin=*,itemsep=1.7mm, rightmargin=2ex]}
+\newcommand{\resumeItemListStart}{\begin{justify}\begin{itemize}[leftmargin=3ex, rightmargin=2ex, noitemsep,labelsep=1.2mm,itemsep=0mm]\small}
+
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}\vspace{2mm}}
+\newcommand{\resumeHeadingSkillEnd}{\end{itemize}\vspace{-2mm}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\end{justify}\vspace{-2mm}}
+\newcommand{\cvsection}[1]{%
+\vspace{2mm}
+\begin{tcolorbox}
+    \textbf{\large #1}
+\end{tcolorbox}
+    \vspace{-4mm}
+}
+
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}%
+\newcolumntype{R}{>{\raggedleft\arraybackslash}X}%
+\newcolumntype{C}{>{\centering\arraybackslash}X}%
+%---- End of Packages and Functions ------
+
+%-------------------------------------------
+%%%%%%  CV STARTS HERE  %%%%%%%%%%%
+%%%%%% DEFINE ELEMENTS HERE %%%%%%%
+\newcommand{\name}{Rahul Valavoju} % Your Name
+\newcommand{\course}{B.Tech in Computer Science} % Your Program
+\newcommand{\roll}{} % Your Roll No. - Not provided
+\newcommand{\phone}{9391376603} % Your Phone Number
+\newcommand{\emaila}{rahulvalavoju123@gmail.com} %Email 1
+\newcommand{\emailb}{} %Email 2 - Not provided
+
+
+\begin{document}
+\fontfamily{cmr}\selectfont
+%----------HEADING-----------------
+% Modified header to be generic and avoid missing image error.
+% The original template header with \parbox and \includegraphics was removed due to missing image and specific institute placeholders.
+% This version ensures clean contact info at the top using standard commands.
+\begin{center}
+    \textbf{\Huge \name} \\
+    \vspace{1mm}
+    \small
+    \faEnvelope\ \href{mailto:\emaila}{\emaila} \textperiodcentered\ 
+    \faPhone\ +91-\phone \textperiodcentered\ 
+    \faGithub\ \href{https://github.com/RAHULGIT99}{RAHULGIT99} \textperiodcentered\ 
+    \faLinkedin\ \href{https://www.linkedin.com/in/rahul-valavoju/}{rahul-valavoju}
+\end{center}
+\vspace{-2mm}
+
+
+%-----------PROFESSIONAL SUMMARY-----------
+\section{\textbf{Professional Summary}}
+\resumeItemListStart
+    \item {Highly motivated and results-driven \textbf{Backend Engineer} with hands-on experience in designing, developing, and deploying scalable applications using \textbf{Spring Boot}, \textbf{Java}, and \textbf{PostgreSQL}. Proficient in crafting robust \textbf{RESTful APIs}, optimizing database performance, and collaborating effectively in \textbf{Agile} environments. Eager to apply strong problem-solving skills and technical expertise to build efficient and impactful backend systems.}
+\resumeItemListEnd
+\vspace{-5.5mm}
+
+
+%-----------EXPERIENCE-----------------
+\section{\textbf{Experience}}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Feuji}{Hyderabad, India}
+      {AI Intern}{May 2025 – July 2025}
+      \vspace{-2.0mm}
+      \resumeItemListStart
+        \item {Architected and developed robust \textbf{backend services} for a real-world Gate Management System, leveraging \textbf{Spring Boot} for high-performance \textbf{microservices} and efficient request handling.}
+        \item {Engineered and optimized \textbf{PostgreSQL} databases, managing schema design and complex queries for efficient data storage and retrieval within a critical \textbf{supply chain} domain, enhancing data integrity and access speed.}
+        \item {Collaborated effectively in an \textbf{Agile} development environment to design and implement scalable, production-ready \textbf{RESTful APIs}, significantly optimizing system performance and ensuring seamless integration across modules.}
+    \resumeItemListEnd
+    
+  \resumeSubHeadingListEnd
+\vspace{-8.5mm}
+
+
+%-----------TECHNICAL SKILLS-----------------
+\section{\textbf{Technical Skills}}
+  \begin{itemize}[leftmargin=0.05in, label={}]
+    \small{\item{
+      \textbf{Programming Languages}{: Java, Python, Javascript, SQL, HTML, CSS} \\
+      \textbf{Frameworks \& Libraries}{: Spring Boot, React.js, Node.js, Express.js, FastAPI} \\
+      \textbf{Databases \& Cloud}{: PostgreSQL, MongoDB, AWS (Basic)} \\
+      \textbf{Developer Tools}{: Git, VS Code, Postman} \\
+      \textbf{Technologies}{: Machine Learning, Natural Language Processing, RESTful APIs, Microservices, System Design} \\
+    }}
+  \end{itemize}
+  \vspace{-16pt}
+
+
+%-----------PROJECTS-----------------
+\section{\textbf{Personal Projects}}
+\resumeSubHeadingListStart
+
+    \resumeProject
+      {Diabetes Risk Prediction System} %Project Name
+      {Developed a cross-platform mobile application utilizing machine learning for proactive health insights.} %Project description(Your input in the project)} %Project Name, Location Name
+      {\href{https://github.com/RAHULGIT99/Diabetic-App}{GitHub Link}} %Event dates (using GitHub link here)
+
+      \resumeItemListStart
+        \item {Tools \& technologies used: \textbf{Python}, \textbf{Machine Learning (e.g., Scikit-learn)}, Mobile Development Frameworks}
+        \item {Designed and implemented various \textbf{ML algorithms}, achieving high predictive accuracy for early diabetes risk assessment, enhancing user self-management and preventive care.}
+    \resumeItemListEnd
+    \vspace{-2mm}
+    
+    \resumeProject
+      {E-commerce Review Analysis Platform} %Project Name
+      {Engineered a scalable aggregator for customer reviews, leveraging NLP for actionable summaries.} %Project description(Your input in the project)} %Project Name, Location Name
+      {\href{https://github.com/RAHULGIT99/MERN-PROJECT}{GitHub Link}} %Event dates (using GitHub link here)
+
+      \resumeItemListStart
+        \item {Tools \& technologies used: \textbf{Node.js}, \textbf{Express.js}, \textbf{MongoDB} (\textbf{MERN Stack}), \textbf{React.js}, \textbf{Natural Language Processing}}
+        \item {Developed robust backend services to scrape and analyze reviews from multiple platforms, significantly reducing user decision-making time by streamlining information access.}
+    \resumeItemListEnd
+    \vspace{-2mm}
+
+    \resumeProject
+      {AI Powered Interview Assistant} %Project Name
+      {Created an AI-driven system for interview simulation and real-time feedback with NLP capabilities.} %Project description(Your input in the project)} %Project Name, Location Name
+      {\href{https://github.com/RAHULGIT99/samvaad}{GitHub Link}} %Event dates (using GitHub link here)
+
+      \resumeItemListStart
+        \item {Tools \& technologies used: \textbf{Python}, \textbf{Natural Language Processing (NLP)}, Speech-to-Text, Text-to-Speech, \textbf{FastAPI}}
+        \item {Designed and implemented a comprehensive scoring algorithm to evaluate verbal responses based on relevance, clarity, and confidence, enabling users to track and enhance communication skills effectively.}
+    \resumeItemListEnd
+      
+  \resumeSubHeadingListEnd
+\vspace{-5.5mm}
+
+
+%-----------EDUCATION-----------
+\section{\textbf{Education}}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Keshav Memorial Institute Of Technology}{CGPA: 8.1}
+      {B.Tech in Computer Science}{2022 – 2026}
+    \resumeSubheading
+      {Narayana Junior College}{Percentage: 94.8\%}
+      {M.P.C. (Mathematics, Physics, Chemistry)}{2020 – 2022}
+    \resumeSubheading
+      {Narayana Olympiad High School}{CGPA: 10}
+      {Secondary School Certificate (SSC)}{Up to 2020}
+  \resumeSubHeadingListEnd
+\vspace{-5.5mm}
+%
+
+%-----------AWARDS & ACHIEVEMENTS-----------------
+\section{\textbf{Awards \& Achievements}}
+\vspace{-0.4mm}
+\resumeSubHeadingListStart
+\resumePOR{1st Place: Running Race} % Award
+    {Achieved first place in a competitive running race, demonstrating strong athletic performance and dedication.} % Event
+    {202X} % Placeholder year
+    
+\resumePOR{1st Place: Email Summarization Tool} % Award
+    {Developed an \textbf{AI-driven} tool with Datamatics, significantly cutting response times and boosting customer support efficiency.} % Event
+    {202X} % Assuming recent, exact year not given
+    
+\resumePOR{1st Place: Smart Interview Assistant} % Award
+    {Architected an innovative \textbf{AI assistant} that automated candidate screening and streamlined recruitment workflows, enhancing efficiency.} % Event
+    {202X} % Assuming recent, exact year not given
+    
+\resumePOR{Top 15 Ranking (out of 350+): E-commerce Aggregator} % Award
+    {Recognized for developing an e-commerce aggregator that significantly enhanced user online shopping experiences via advanced review analysis.} % Event
+    {202X} % Assuming recent, exact year not given
+
+\resumePOR{4th Place: Feuji AI Hackathon} % Award
+    {Awarded for developing a robust \textbf{UI automation tool} for automated testing workflows and website navigation mindmap generation, improving development efficiency.} % Event
+    {2025} % Consistent with internship dates
+
+\resumeSubHeadingListEnd
+\vspace{-5mm}
+
+
+% Removed "Positions of Responsibility" section as no content was provided for it.
+% The "Soft Skills", "Coursework", "Areas of Interest" fields in the original template's
+% Technical Skills section have been integrated into a streamlined "Technical Skills"
+% section focusing on core technologies for ATS optimization for technical roles.
+
+%-------------------------------------------
+\end{document}

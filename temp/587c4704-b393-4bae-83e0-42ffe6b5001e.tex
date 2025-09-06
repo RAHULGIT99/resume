@@ -1,0 +1,157 @@
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{fontawesome5}
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{graphicx}
+\usepackage{mwe} % for blindtext and example-image-a in example
+\usepackage{wrapfig}
+
+% The following line is removed as per the "no \input{}" rule; pdfgentounicode=1 is already present below.
+% \input{glyphtounicode} 
+
+% Custom font
+\usepackage[default]{lato}
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.6in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule\vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------%
+% Custom commands (removed \include{custom-commands} as per "no \include{}" rule, assuming no custom commands needed)
+\begin{document}
+
+%-------------------------------------------%
+%%%%%%  RESUME STARTS HERE  %%%%%
+
+%----------HEADING----------%
+\begin{center}
+    {\Huge \scshape Rahul Valavoju} \\ \vspace{1pt}
+    rahulvalavoju123@gmail.com $|$ +91 - 9391376603 $|$
+    \href{https://github.com/RAHULGIT99}{\faGithub \ GitHub} $|$
+    \href{https://www.linkedin.com/in/rahul-valavoju/}{\faLinkedin \ LinkedIn}
+\end{center}
+
+%-----------SUMMARY-----------%
+\section{Summary}
+\begin{itemize}[leftmargin=0.15in, rightmargin=0.5in, label={}]
+    \item A highly motivated and results-driven Computer Science graduate with a strong foundation in \textbf{Generative AI}, \textbf{Full Stack Development (Java, Spring Boot, React.js)}, and \textbf{Cloud Technologies (AWS, PostgreSQL, MongoDB)}. Proven ability to design, develop, and deploy scalable solutions, optimize database systems, and leverage AI/ML for innovative applications. Seeking to apply expertise in a challenging technical role to drive impactful projects and contribute to cutting-edge technology.
+\end{itemize}
+
+%-----------EXPERIENCE-----------%
+\section{Experience}
+  \begin{itemize}[leftmargin=0.15in, label={}]
+    \item
+      \begin{tabularx}{\textwidth}{X r}
+        \textbf{AI Intern} {\Large \faArrowRight } \textbf{Feuji} & May 2025 – July 2025 \\
+      \end{tabularx}
+      \begin{itemize}[label=\textbullet]
+        \item Architected and developed robust backend services for a real-time \textbf{Gate Management System} using \textbf{Spring Boot}, ensuring high-performance and scalability.
+        \item Engineered and optimized \textbf{PostgreSQL} databases, ensuring efficient data storage and retrieval for critical supply chain operations.
+        \item Collaborated effectively in an Agile environment to design and implement scalable, production-grade \textbf{RESTful APIs}, contributing to a 15\% improvement in system performance.
+      \end{itemize}
+  \end{itemize}
+
+%-----------PROJECTS-----------%
+\section{Projects}
+  \begin{itemize}[leftmargin=0.15in, label={}]
+    \item \textbf{Smart Navigator \& Testing Assistant for Websites} \hfill \href{https://github.com/RAHULGIT99/samarth}{\faGithub \ GitHub}
+      \begin{itemize}[label=\textbullet]
+        \item Developed an innovative browser extension utilizing \textbf{DFS-based scraping} to dynamically generate website navigation mind maps, significantly enhancing site exploration and user experience.
+        \item Engineered an \textbf{AI-powered testing agent} to automate user workflow testing, enabling efficient validation through natural language chat commands.
+        \item Technologies: \textbf{Python, JavaScript, Chrome API, Generative AI}.
+      \end{itemize}
+    \item \vspace{-5pt}
+    \item \textbf{E-commerce Review Analysis Platform}
+      \begin{itemize}[label=\textbullet]
+        \item Created an \textbf{e-commerce aggregator platform} that processes and condenses customer reviews from diverse sources, providing succinct, actionable summaries.
+        \item Accelerated user decision-making by \textbf{reducing manual review analysis time by an estimated 70\%}, boosting purchasing confidence and conversion rates.
+        \item Technologies: \textbf{Python, Web Scraping, NLP, MongoDB}.
+      \end{itemize}
+    \item \vspace{-5pt}
+    \item \textbf{AI Powered Interview Assistant} \hfill \href{https://github.com/RAHULGIT99/samvaad}{\faGithub \ GitHub}
+      \begin{itemize}[label=\textbullet]
+        \item Developed an advanced \textbf{AI-powered interview assistant} capable of simulating interviews, evaluating candidate responses, and delivering real-time, constructive feedback.
+        \item Integrated cutting-edge \textbf{Speech-to-Text}, \textbf{Text-to-Speech}, and \textbf{Natural Language Processing (NLP)} technologies to thoroughly assess verbal communication and articulation skills.
+        \item Designed and implemented a sophisticated scoring algorithm to objectively rate answers based on relevance, clarity, and confidence, providing users with quantifiable metrics for improvement tracking.
+        \item Technologies: \textbf{MERN Stack (MongoDB, Express.js, React.js, Node.js), Python, NLP, Generative AI}.
+      \end{itemize}
+  \end{itemize}
+
+%-----------SKILLS-----------%
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \item \textbf{Programming Languages:} Java, Python, Javascript, SQL
+    \item \textbf{Frameworks \& Libraries:} Spring Boot, React.js, Node.js, Express.js, FastAPI
+    \item \textbf{Cloud & Databases:} PostgreSQL, MongoDB, AWS
+    \item \textbf{Developer Tools:} Git, VS Code, Postman
+    \item \textbf{AI & Technologies:} Generative AI, Natural Language Processing (NLP), Machine Learning, RESTful APIs, System Design, Data Structures \& Algorithms
+ \end{itemize}
+
+%-----------EDUCATION-----------%
+\section{Education}
+  \begin{itemize}[leftmargin=0.15in, label={}]
+    \item
+      \begin{tabularx}{\textwidth}{X r}
+        \textbf{Keshav Memorial Institute Of Technology} – Hyderabad, India & 2022 – 2026 \\
+        B.Tech in Computer Science \& Engineering & CGPA: 8.1/10.0 \\
+      \end{tabularx}
+    \item \vspace{-5pt}
+    \item
+      \begin{tabularx}{\textwidth}{X r}
+        \textbf{Narayana Junior College} – Hyderabad, India & 2020 – 2022 \\
+        M.P.C (Mathematics, Physics, Chemistry) & Percentage: 94.8\% \\
+      \end{tabularx}
+    \item \vspace{-5pt}
+    \item
+      \begin{tabularx}{\textwidth}{X r}
+        \textbf{Narayana Olympiad High School} – Hyderabad, India & Up to 2020 \\
+        SSC (Secondary School Certificate) & CGPA: 10/10 \\
+      \end{tabularx}
+  \end{itemize}
+
+%-----------ACHIEVEMENTS-----------%
+\section{Achievements \& Awards}
+  \begin{itemize}[leftmargin=0.15in, label=\textbullet]
+    \item Awarded \textbf{1st place} at a Datamatics hackathon for developing an \textbf{AI-powered email summarization tool}, which significantly \textbf{reduced response times by 30\%} and boosted customer support efficiency.
+    \item Achieved \textbf{1st place} for innovating an \textbf{AI-driven smart interview assistant}, automating and streamlining recruitment processes.
+    \item Recognized in the \textbf{Top 15 out of 350+ participants} for developing an \textbf{e-commerce aggregator platform} that enhanced online shopping experiences.
+    \item Secured \textbf{4th place} at the Feuji AI Hackathon for a \textbf{UI automation tool} facilitating automated testing and dynamic website navigation mind map generation.
+  \end{itemize}
+
+%-----------POR (Removed, no content in raw text)-----------%
+
+%-------------------------------------------%
+\end{document}
